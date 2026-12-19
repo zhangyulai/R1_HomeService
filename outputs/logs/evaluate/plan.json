@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "version": 1,
+    "task": "full_task",
+    "seed_start": 19121600,
+    "episodes": 20,
+    "scene": "fixed",
+    "initial_can_xy_m": [
+      -0.003,
+      0.003
+    ],
+    "initial_pelvis_xy_m": [
+      -0.0005,
+      0.0005
+    ],
+    "pad_friction": [
+      1.49,
+      1.61
+    ],
+    "floor_friction": [
+      0.97,
+      1.03
+    ],
+    "criteria": {
+      "min_carry_m": 3.94,
+      "max_error_m": 0.05,
+      "max_tilt_deg": 10,
+      "max_closed_angle_rad": 0.035,
+      "min_open_angle_rad": 1.37,
+      "min_independent_s": 3,
+      "min_released_width_m": 0.08,
+      "min_final_clearance_m": 0.18
+    }
+  },
+  "seeds": [
+    19121600,
+    19121601,
+    19121602,
+    19121603,
+    19121604,
+    19121605,
+    19121606,
+    19121607,
+    19121608,
+    19121609,
+    19121610,
+    19121611,
+    19121612,
+    19121613,
+    19121614,
+    19121615,
+    19121616,
+    19121617,
+    19121618,
+    19121619
+  ],
+  "files": {
+    "configs/service_protocol.json": "b99c523c17774fdb4147c948dc781371727d0e48d64c9f0d6373f841d86e04d4",
+    "checkpoints/leg_policy.npz": "c36fa998d78b310c174d6c2d8695241b00cea23fd873b50478596beb2ce6509d",
+    "assets/robots/r1/r1.xml": "2345375529e0cebe3f02a7368fe05d15eafdf33bc2bf79893f0ad77f53e081d1",
+    "controllers/arm_ik.py": "2f8570a03a580d9c3d40a09faf419fb660a71aae09150200a0df8e16cf22fcd2",
+    "controllers/whole_body.py": "cbba854cd635969a4241f82f36f8aa14271335e5cc5b2a774c2eaa65af5a410a",
+    "controllers/gripper.py": "17f19abc992ba220e220374652ff7236c2d5d456c8ea47d983e389df0955571d",
+    "controllers/locomotion.py": "eb772b8c09430ec889db65ea3d2b11392bbb6da78a86e9707cab1f29250b24f2",
+    "training/policy.py": "7f45a024c8e64aa1d0c81b160331346fee4317d7dec97415d4a586064200f1f3",
+    "environments/scene.py": "7efa4e6736b0a8cb6164c933be3e4ae684e510abe8b1e04487b8b7c22a1e30df",
+    "simulation/environment.py": "d2589ea4fa992262864e51b24104a274351f81f30e896cc9127e53b4e0fa0a11",
+    "simulation/interior.py": "7a4538da6fa7fa2fa8e4919dfed25881d8a49cced575fbbc15c1ef52709eaf2d",
+    "tasks/mission.py": "fc4adec90dcd96ff4dfbf7f2cb675e06be812f2a5a645c2b81805a73dc4bbec8",
+    "tasks/plant.py": "0e123770585acdfd474f80fa353e8b176449f2294da23d1b78109eef823c2138",
+    "tasks/experiment.py": "c443ebef134533550153a6fc13b3d085b3fe8606e9ba82009d9a77f10d8b308f",
+    "planning/grid.py": "0fba525a7cbb7f24f9fc749a6fe8837682ac0bdd35091283fdff1083bbfdcdd9",
+    "configs/locomotion.yaml": "55152839076fcd7473282c7fefc141500f5cf66b30af7f18671545205bcae942",
+    "configs/gripper.yaml": "a3f97cc5464dedd5d132eae46d3636efa782627db5c4d7e7caa547a4722b971b"
+  }
+}

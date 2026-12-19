@@ -1,0 +1,14 @@
+{
+  "file": "outputs/videos/global_19121600.mp4",
+  "trace": "outputs/traces/global_19121600.npz",
+  "sha256": "77452c9d95fe3ceeed281341a066c9c9d1d57dc1c971a2ba15b6eace0766730c",
+  "source_sha256": "942139cf8e6d9f0090d4959aae3fffe9b5df986424fffa8e1e5dd54b4fcbee88",
+  "frames": 2763,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 92.1,
+  "sim_seconds": 92.05999999996685,
+  "codec": "h264_nvenc",
+  "camera": "global"
+}

@@ -1,0 +1,8 @@
+{
+  "iterations": 4,
+  "identical_tensors": 69,
+  "checkpoint_sha256": {
+    "smoke": "cde3a53b81a5b5f7806c5785476ef715494555072fad7e2ff901186a10448456",
+    "uninterrupted": "85efd7e0681e6f9cebf23abda74366f55ee2c28f53d4c1d2b0447be569d3770f"
+  }
+}

@@ -1,0 +1,10 @@
+    runner = runner_for(cfg, base, state)
+  File "./training/train.py", line 92, in runner_for
+    episodes = [
+  File "./training/train.py", line 93, in <listcomp>
+    Episode(base, cfg, cfg["seed"], j, None if inference or state is None else state["sim"][j])
+  File "./training/env.py", line 70, in __init__
+    self.reset()
+  File "./training/env.py", line 193, in reset
+    raise ValueError("V6 grasp reset has no bilateral can contact on this model")
+ValueError: V6 grasp reset has no bilateral can contact on this model

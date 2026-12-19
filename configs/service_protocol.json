@@ -1,0 +1,21 @@
+{
+    "version": 1,
+    "task": "full_task",
+    "seed_start": 19121600,
+    "episodes": 20,
+    "scene": "fixed",
+    "initial_can_xy_m": [-0.003, 0.003],
+    "initial_pelvis_xy_m": [-0.0005, 0.0005],
+    "pad_friction": [1.49, 1.61],
+    "floor_friction": [0.97, 1.03],
+    "criteria": {
+        "min_carry_m": 3.94,
+        "max_error_m": 0.05,
+        "max_tilt_deg": 10,
+        "max_closed_angle_rad": 0.035,
+        "min_open_angle_rad": 1.37,
+        "min_independent_s": 3,
+        "min_released_width_m": 0.08,
+        "min_final_clearance_m": 0.18
+    }
+}

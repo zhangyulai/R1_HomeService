@@ -1,0 +1,367 @@
+[
+  {
+    "average_reward": 0.12246152013540268,
+    "actor_mlp_delta_l2": 0.09399080276489258,
+    "value": 2.3263717591762543,
+    "surrogate": -0.016758221318013966,
+    "entropy": -1.1409026607871056,
+    "terms": {
+      "track_linear": 0.9499636292457581,
+      "track_yaw": 0.9940705299377441,
+      "balance": 0.9999707937240601,
+      "height": 0.9999987483024597,
+      "slip": 1.0146453860215843e-05,
+      "collision": 0.0,
+      "smooth": 0.01130669191479683,
+      "torque": 0.013218428939580917,
+      "energy": 0.029955271631479263,
+      "joint_limit": 0.0,
+      "stable_stop": 0.522305965423584,
+      "arm_tracking": 0.9999973177909851,
+      "hand_stability": 0.0394865944981575,
+      "wrist_rotation": 0.013735382817685604,
+      "can_tilt": 0.04522005096077919,
+      "dropped": 0.0,
+      "falling": 0.0
+    },
+    "episodes": [],
+    "iteration": 1,
+    "control_steps": 256,
+    "physics_steps": 2560,
+    "seconds": 0.5606281489999674,
+    "active": [
+      {
+        "route": "carry_back",
+        "step": 64,
+        "seed": 7123,
+        "arm_scale": 1.0107112057005698,
+        "claw_scale": 1.0569044596106356,
+        "floor_friction": 1.034009697223359,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.33293176803903357
+      },
+      {
+        "route": "forward",
+        "step": 64,
+        "seed": 7124,
+        "arm_scale": 1.0044938530427998,
+        "claw_scale": 0.9944179095290152,
+        "floor_friction": 0.9439119237811762,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.35
+      },
+      {
+        "route": "carry_turn",
+        "step": 64,
+        "seed": 7125,
+        "arm_scale": 0.994386833366749,
+        "claw_scale": 1.0254345600358943,
+        "floor_friction": 0.9799852814336356,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.36958740591871164
+      },
+      {
+        "route": "side",
+        "step": 64,
+        "seed": 7126,
+        "arm_scale": 1.0068324979739358,
+        "claw_scale": 1.0249474196544273,
+        "floor_friction": 1.091710054347262,
+        "wrist_mass_kg": 0.10064953408619226,
+        "can_kg": 0.35
+      }
+    ]
+  },
+  {
+    "average_reward": 0.107272207736969,
+    "actor_mlp_delta_l2": 0.07001081109046936,
+    "value": 1.718384563922882,
+    "surrogate": -0.016162045300006866,
+    "entropy": -1.1367197036743164,
+    "terms": {
+      "track_linear": 0.8134033679962158,
+      "track_yaw": 0.9629610776901245,
+      "balance": 0.9999818801879883,
+      "height": 0.9999991059303284,
+      "slip": 6.225903052836657e-05,
+      "collision": 0.0,
+      "smooth": 0.01059643179178238,
+      "torque": 0.026102647185325623,
+      "energy": 0.11430663615465164,
+      "joint_limit": 0.0,
+      "stable_stop": 0.026189493015408516,
+      "arm_tracking": 0.9999942183494568,
+      "hand_stability": 0.1762223094701767,
+      "wrist_rotation": 0.059264957904815674,
+      "can_tilt": 0.04543345794081688,
+      "dropped": 0.0,
+      "falling": 0.0
+    },
+    "episodes": [],
+    "iteration": 2,
+    "control_steps": 512,
+    "physics_steps": 5120,
+    "seconds": 0.5508203829995182,
+    "active": [
+      {
+        "route": "carry_back",
+        "step": 128,
+        "seed": 7123,
+        "arm_scale": 1.0107112057005698,
+        "claw_scale": 1.0569044596106356,
+        "floor_friction": 1.034009697223359,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.33293176803903357
+      },
+      {
+        "route": "forward",
+        "step": 128,
+        "seed": 7124,
+        "arm_scale": 1.0044938530427998,
+        "claw_scale": 0.9944179095290152,
+        "floor_friction": 0.9439119237811762,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.35
+      },
+      {
+        "route": "carry_turn",
+        "step": 128,
+        "seed": 7125,
+        "arm_scale": 0.994386833366749,
+        "claw_scale": 1.0254345600358943,
+        "floor_friction": 0.9799852814336356,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.36958740591871164
+      },
+      {
+        "route": "side",
+        "step": 128,
+        "seed": 7126,
+        "arm_scale": 1.0068324979739358,
+        "claw_scale": 1.0249474196544273,
+        "floor_friction": 1.091710054347262,
+        "wrist_mass_kg": 0.10064953408619226,
+        "can_kg": 0.35
+      }
+    ]
+  },
+  {
+    "average_reward": 0.1137048602104187,
+    "actor_mlp_delta_l2": 0.05803724005818367,
+    "value": 1.840866670012474,
+    "surrogate": -0.008687501540407538,
+    "entropy": -1.1422754898667336,
+    "terms": {
+      "track_linear": 0.878773033618927,
+      "track_yaw": 0.9630144834518433,
+      "balance": 0.999982476234436,
+      "height": 0.9999993443489075,
+      "slip": 0.00014068238670006394,
+      "collision": 0.0,
+      "smooth": 0.010523821227252483,
+      "torque": 0.02156987413764,
+      "energy": 0.07418880611658096,
+      "joint_limit": 0.0,
+      "stable_stop": 0.27671998739242554,
+      "arm_tracking": 0.9999952912330627,
+      "hand_stability": 0.16891494393348694,
+      "wrist_rotation": 0.05641258880496025,
+      "can_tilt": 0.04535990580916405,
+      "dropped": 0.0,
+      "falling": 0.0
+    },
+    "episodes": [],
+    "iteration": 3,
+    "control_steps": 768,
+    "physics_steps": 7680,
+    "seconds": 0.5965988249990914,
+    "active": [
+      {
+        "route": "carry_back",
+        "step": 192,
+        "seed": 7123,
+        "arm_scale": 1.0107112057005698,
+        "claw_scale": 1.0569044596106356,
+        "floor_friction": 1.034009697223359,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.33293176803903357
+      },
+      {
+        "route": "forward",
+        "step": 192,
+        "seed": 7124,
+        "arm_scale": 1.0044938530427998,
+        "claw_scale": 0.9944179095290152,
+        "floor_friction": 0.9439119237811762,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.35
+      },
+      {
+        "route": "carry_turn",
+        "step": 192,
+        "seed": 7125,
+        "arm_scale": 0.994386833366749,
+        "claw_scale": 1.0254345600358943,
+        "floor_friction": 0.9799852814336356,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.36958740591871164
+      },
+      {
+        "route": "side",
+        "step": 192,
+        "seed": 7126,
+        "arm_scale": 1.0068324979739358,
+        "claw_scale": 1.0249474196544273,
+        "floor_friction": 1.091710054347262,
+        "wrist_mass_kg": 0.10064953408619226,
+        "can_kg": 0.35
+      }
+    ]
+  },
+  {
+    "average_reward": 0.12284260988235474,
+    "actor_mlp_delta_l2": 0.05711625516414642,
+    "value": 1.5065498501062393,
+    "surrogate": -0.014358523534610868,
+    "entropy": -1.153899684548378,
+    "terms": {
+      "track_linear": 0.9605539441108704,
+      "track_yaw": 0.9798989295959473,
+      "balance": 0.9999328851699829,
+      "height": 0.9999979138374329,
+      "slip": 9.7542506409809e-06,
+      "collision": 0.0,
+      "smooth": 0.011294044554233551,
+      "torque": 0.012011037208139896,
+      "energy": 0.02246183343231678,
+      "joint_limit": 0.0,
+      "stable_stop": 0.6000117659568787,
+      "arm_tracking": 0.9999953508377075,
+      "hand_stability": 0.11684359610080719,
+      "wrist_rotation": 0.0398782342672348,
+      "can_tilt": 0.03423698619008064,
+      "dropped": 0.0,
+      "falling": 0.0
+    },
+    "episodes": [
+      {
+        "seed": 7123,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5478851523237042,
+        "final_tracking_error_m": 0.0001643801635850745,
+        "final_yaw_error_deg": 0.012025275349845668,
+        "max_tracking_error_m": 0.0009416316149441892,
+        "residual_rms_rad": 0.0012015547856986631,
+        "return_total": 23.762509101714834,
+        "carry": true,
+        "delay_ticks": 0,
+        "min_finger_force_N": 15.713787892669222,
+        "max_offset_change_m": 0.006788400513727206,
+        "max_tilt_deg": 5.287390508488071,
+        "domain": {
+          "arm_scale": 1.0107112057005698,
+          "claw_scale": 1.0569044596106356,
+          "floor_friction": 1.034009697223359,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.33293176803903357
+        }
+      },
+      {
+        "seed": 7126,
+        "route": "side",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.21845781469222778,
+        "final_tracking_error_m": 0.00032846177364490546,
+        "final_yaw_error_deg": 0.06520152359571352,
+        "max_tracking_error_m": 0.0006920723350351408,
+        "residual_rms_rad": 0.0009752438397836686,
+        "return_total": 24.934300558791268,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0068324979739358,
+          "claw_scale": 1.0249474196544273,
+          "floor_friction": 1.091710054347262,
+          "wrist_mass_kg": 0.10064953408619226,
+          "can_kg": 0.35
+        }
+      },
+      {
+        "seed": 7124,
+        "route": "forward",
+        "status": "reached",
+        "steps": 235,
+        "net_distance_m": 0.6668434438345694,
+        "final_tracking_error_m": 0.000718920187390138,
+        "final_yaw_error_deg": 0.0005800297940179104,
+        "max_tracking_error_m": 0.0009290589043067538,
+        "residual_rms_rad": 0.000960764136965326,
+        "return_total": 27.470772925549547,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0044938530427998,
+          "claw_scale": 0.9944179095290152,
+          "floor_friction": 0.9439119237811762,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    ],
+    "iteration": 4,
+    "control_steps": 1024,
+    "physics_steps": 10240,
+    "seconds": 0.7339254060007079,
+    "active": [
+      {
+        "route": "side",
+        "step": 52,
+        "seed": 17123,
+        "arm_scale": 1.0122191053521916,
+        "claw_scale": 0.9476527424760147,
+        "floor_friction": 1.0731273997773356,
+        "wrist_mass_kg": 0.00589663496822157,
+        "can_kg": 0.35
+      },
+      {
+        "route": "carry_forward",
+        "step": 21,
+        "seed": 17124,
+        "arm_scale": 0.9840811959969041,
+        "claw_scale": 0.9848094454312933,
+        "floor_friction": 0.8763610424931912,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.3342240941547889
+      },
+      {
+        "route": "carry_turn",
+        "step": 256,
+        "seed": 7125,
+        "arm_scale": 0.994386833366749,
+        "claw_scale": 1.0254345600358943,
+        "floor_friction": 0.9799852814336356,
+        "wrist_mass_kg": 0.0,
+        "can_kg": 0.36958740591871164
+      },
+      {
+        "route": "turn",
+        "step": 52,
+        "seed": 17126,
+        "arm_scale": 1.0079160860574787,
+        "claw_scale": 0.9837867138982181,
+        "floor_friction": 1.0300126399020635,
+        "wrist_mass_kg": 0.12344212384900982,
+        "can_kg": 0.35
+      }
+    ]
+  }
+]

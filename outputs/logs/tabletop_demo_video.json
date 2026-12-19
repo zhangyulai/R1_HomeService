@@ -1,0 +1,14 @@
+{
+  "file": "outputs/videos/tabletop_demo.mp4",
+  "trace": "outputs/traces/tabletop_demo.npz",
+  "sha256": "bc5658561b41c1e3a054ea10f4648c90689ff0133ea5797939aa140387cc2279",
+  "source_sha256": "d859c169df0b90699810bf55cef28697a5f93e6deac7ddb3bfa2c30be1c47b33",
+  "frames": 348,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 11.6,
+  "sim_seconds": 11.56000000000053,
+  "codec": "h264_nvenc",
+  "camera": "auto"
+}

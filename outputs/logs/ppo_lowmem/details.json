@@ -1,0 +1,170 @@
+{
+  "config": {
+    "task": "R1-HomeService-Residual",
+    "seed": 7123,
+    "iterations": 48,
+    "epochs": 4,
+    "hidden": [
+      96,
+      64
+    ],
+    "learning_rate": 0.0001,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "entropy": 0.002,
+    "value_coef": 0.5,
+    "grad_norm": 0.7,
+    "target_kl": 0.02,
+    "action_scale": 0.006,
+    "command_filter": 0.42,
+    "initial_std": 0.22,
+    "weights": {
+      "track_linear": 2.5,
+      "track_yaw": 0.8,
+      "balance": 1.4,
+      "height": 0.65,
+      "slip": -0.5,
+      "collision": -2.5,
+      "smooth": -0.16,
+      "torque": -0.12,
+      "energy": -0.06,
+      "joint_limit": -0.6,
+      "stable_stop": 0.6,
+      "arm_tracking": 0.65,
+      "hand_stability": -0.55,
+      "wrist_rotation": -0.3,
+      "can_tilt": -0.65,
+      "dropped": -12.0,
+      "falling": -12.0
+    },
+    "device": "cpu",
+    "num_envs": 8,
+    "horizon": 96,
+    "mini_batches": 4,
+    "profile": "low_vram",
+    "warm_start": true
+  },
+  "inputs": {
+    "physics": "c01feb4d9649a9e4791c51ad4af01fce19f731f00e4be9f6de176414c737522a",
+    "checkpoints/leg_policy.npz": "c36fa998d78b310c174d6c2d8695241b00cea23fd873b50478596beb2ce6509d",
+    "training/carry_reset.npz": "5cb6d627ebb6117f7fa08dfd3b67dcff3781aa2eea460da69ad68be77be31460",
+    "training/policy.py": "7f45a024c8e64aa1d0c81b160331346fee4317d7dec97415d4a586064200f1f3",
+    "training/env.py": "72f19fc287b4477aadfc65629485d01b328ded7be7758e6de56c41eaac020fa1",
+    "training/train.py": "e4bfe2fad6b6333e5f234b1484c7453c44042c6885553090f54d09fd0353bf0c",
+    "training/rewards.py": "fbb8f66f6a326ecbb10784e1edf35f3a934c7de6495f57ca42181370d13e79e9",
+    "training/mjlab_bridge.py": "f1800c5baf0c31191f4251857d72f193967d1500efba29dc778224a3ba175d95",
+    "controllers/locomotion.py": "eb772b8c09430ec889db65ea3d2b11392bbb6da78a86e9707cab1f29250b24f2",
+    "controllers/gripper.py": "17f19abc992ba220e220374652ff7236c2d5d456c8ea47d983e389df0955571d",
+    "controllers/whole_body.py": "cbba854cd635969a4241f82f36f8aa14271335e5cc5b2a774c2eaa65af5a410a",
+    "configs/gripper.yaml": "a3f97cc5464dedd5d132eae46d3636efa782627db5c4d7e7caa547a4722b971b",
+    "configs/locomotion.yaml": "55152839076fcd7473282c7fefc141500f5cf66b30af7f18671545205bcae942"
+  },
+  "motor_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_roll_joint",
+    "waist_yaw_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "head_pitch_joint",
+    "head_yaw_joint",
+    "left_finger_1",
+    "left_finger_2",
+    "right_finger_1",
+    "right_finger_2"
+  ],
+  "fields": {
+    "velocity_local": [
+      0,
+      3
+    ],
+    "angular_velocity_local": [
+      3,
+      6
+    ],
+    "projected_gravity": [
+      6,
+      9
+    ],
+    "command_vx_vy_yaw_height": [
+      9,
+      13
+    ],
+    "height_error": [
+      13,
+      14
+    ],
+    "joint_pos": [
+      14,
+      40
+    ],
+    "joint_vel": [
+      40,
+      66
+    ],
+    "joint_reference": [
+      66,
+      92
+    ],
+    "joint_error": [
+      92,
+      118
+    ],
+    "finger_widths": [
+      118,
+      122
+    ],
+    "foot_contact": [
+      122,
+      124
+    ],
+    "right_pads": [
+      124,
+      126
+    ],
+    "carry": [
+      126,
+      127
+    ],
+    "can_up_local": [
+      127,
+      130
+    ],
+    "can_to_tcp_local": [
+      130,
+      133
+    ],
+    "previous_filtered_action": [
+      133,
+      145
+    ]
+  },
+  "observations": 145,
+  "actions": 12,
+  "mjlab": "1.6.0",
+  "mujoco": "3.17.0",
+  "torch": "2.8.0+cpu",
+  "rsl_rl": "5.4.2",
+  "learner": "cpu",
+  "physics": "cpu",
+  "cuda": null
+}

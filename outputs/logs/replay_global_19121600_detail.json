@@ -1,0 +1,77 @@
+{
+  "trace": "outputs/traces/global_19121600.npz",
+  "sha256": "942139cf8e6d9f0090d4959aae3fffe9b5df986424fffa8e1e5dd54b4fcbee88",
+  "mujoco": "3.17.0",
+  "detail": true,
+  "fridge": true,
+  "low": true,
+  "geom_mu": {
+    "left_pad_1": 1.5436605008816366,
+    "left_pad_2": 1.5844855041667982,
+    "right_pad_1": 1.5844458548182225,
+    "right_pad_2": 1.5374514702624726,
+    "floor": 0.9787614009402767
+  },
+  "steps": 46030,
+  "sim_s": 92.06,
+  "snapshots": 4605,
+  "identical_snapshots": 4605,
+  "abs_tolerance": 1e-09,
+  "max_abs_error": {
+    "time": 0.0,
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "ctrl": 0.0
+  },
+  "first_bad_snapshot": null,
+  "warnings": 0,
+  "command_limit_excess": 0.0,
+  "verified": true,
+  "unexpected_contacts": 0,
+  "first_unexpected": null,
+  "support": {
+    "left_steps": 38589,
+    "right_steps": 39395,
+    "no_foot_steps": 1,
+    "min_pelvis_m": 0.4889394151201495,
+    "min_up_axis_z": 0.9999961951240774,
+    "both_feet_final_step": true
+  },
+  "can": {
+    "bilateral_steps": 23365,
+    "peak_pad_N": [
+      16.32622683700533,
+      16.274132015260257
+    ],
+    "longest_unsupported_bilateral_grip_s": 45.358000000000004,
+    "feet_midpoint_net_m_during_grip": 4.000960831102928,
+    "max_lift_m": 0.03618829996343875,
+    "longest_grip_above_10cm_s": 0.0,
+    "table_A_steps": 15327,
+    "table_B_steps": 8021,
+    "terminal_B_support_without_pad_s": 15.392,
+    "final_3s_B_max_offset_m": 6.439352529977668e-07,
+    "final_xyz_m": [
+      -2.3037019699913905,
+      0.20743689060290849,
+      0.5574973159998533
+    ],
+    "final_tilt_deg": 0.0007294165567600382
+  },
+  "door": {
+    "bilateral_handle_steps": 6736,
+    "peak_left_pad_N": [
+      46.889915100332615,
+      46.976443224330446
+    ],
+    "peak_rad": 1.4431674797857266,
+    "final_rad": -4.492996452118306e-05,
+    "opening_rad_with_two_pads": 1.3045145964629032,
+    "closing_rad_with_two_pads": 1.2815589092258142,
+    "min_handle_moment_Nm": -1.3534894031171933,
+    "max_handle_moment_Nm": 1.0794573788584545,
+    "handle_work_J": 1.0559430244770247,
+    "work_J_opening": 0.36293417765629726,
+    "work_J_closing": 0.6930088468207274
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "command": "bash run.sh --mode full_task --record --name auto_recheck",
+  "exit_status": 0,
+  "same_result": true,
+  "same_trace": true,
+  "same_mp4": true,
+  "trace_sha256": "2057f1f3bb4e9cc8944b6a39a47a8d4bf98c9a4086b13b8ff172e95e7442fc36",
+  "mp4_sha256": "e269eb5aebd5863dd470bfa3904b62553a78573115957cba12b50895ba8ea6e8"
+}

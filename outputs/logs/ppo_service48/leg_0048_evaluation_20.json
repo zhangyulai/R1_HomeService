@@ -1,0 +1,1026 @@
+{
+  "policy": "leg_0048.npz",
+  "sha256": "1a7218c86c847b3bcda1000ff0a7bcae736cdc9b8f187bac41795af2ac11d5bb",
+  "episodes": [
+    {
+      "export": {
+        "seed": 510001,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5471128853126251,
+        "final_tracking_error_m": 0.0006778294157523252,
+        "final_yaw_error_deg": 0.029536628525533504,
+        "max_tracking_error_m": 0.0018190968831239105,
+        "residual_rms_rad": 0.0013580778617791407,
+        "return_total": 23.77418309803027,
+        "carry": true,
+        "delay_ticks": 0,
+        "min_finger_force_N": 15.672033847826942,
+        "max_offset_change_m": 0.007479676999265063,
+        "max_tilt_deg": 5.17816439335764,
+        "domain": {
+          "arm_scale": 0.9926833195003386,
+          "claw_scale": 0.9618424394668257,
+          "floor_friction": 1.0481210344052276,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.38479287217587227
+        }
+      },
+      "deployed": {
+        "seed": 510001,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5471602662288932,
+        "final_tracking_error_m": 0.00016954161008676057,
+        "final_yaw_error_deg": 0.07009127010095623,
+        "max_tracking_error_m": 0.0007235768115224483,
+        "residual_rms_rad": 0.0009680860808628129,
+        "return_total": 23.774187242253284,
+        "carry": true,
+        "delay_ticks": 0,
+        "min_finger_force_N": 15.671965249284991,
+        "max_offset_change_m": 0.007368400321394658,
+        "max_tilt_deg": 5.1781286058563625,
+        "domain": {
+          "arm_scale": 0.9926833195003386,
+          "claw_scale": 0.9618424394668257,
+          "floor_friction": 1.0481210344052276,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.38479287217587227
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510002,
+        "route": "forward",
+        "status": "reached",
+        "steps": 229,
+        "net_distance_m": 0.49429286659420496,
+        "final_tracking_error_m": 0.00033004848979089664,
+        "final_yaw_error_deg": 0.08341969665026117,
+        "max_tracking_error_m": 0.0012280209564371242,
+        "residual_rms_rad": 0.001040148659703435,
+        "return_total": 27.18110477261186,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0067055567676626,
+          "claw_scale": 0.9907467769855848,
+          "floor_friction": 1.0000376872948031,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510002,
+        "route": "forward",
+        "status": "reached",
+        "steps": 229,
+        "net_distance_m": 0.4943198179541398,
+        "final_tracking_error_m": 0.00024127540474701877,
+        "final_yaw_error_deg": 0.06759393548693522,
+        "max_tracking_error_m": 0.0008447430991868504,
+        "residual_rms_rad": 0.0006961740806406754,
+        "return_total": 27.18220380530802,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0067055567676626,
+          "claw_scale": 0.9907467769855848,
+          "floor_friction": 1.0000376872948031,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510003,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.09910574434248656,
+        "final_tracking_error_m": 0.0003637780901909341,
+        "final_yaw_error_deg": 0.10264505498229412,
+        "max_tracking_error_m": 0.0014192872263388402,
+        "residual_rms_rad": 0.0013731739954168129,
+        "return_total": 30.302180302828308,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.609663823652326,
+        "max_offset_change_m": 0.007313821984038519,
+        "max_tilt_deg": 5.307695545137844,
+        "domain": {
+          "arm_scale": 1.0106273699414758,
+          "claw_scale": 0.9927570103388994,
+          "floor_friction": 1.038829669782544,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.31889069088636135
+        }
+      },
+      "deployed": {
+        "seed": 510003,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.09882302003091363,
+        "final_tracking_error_m": 0.0001603674276183009,
+        "final_yaw_error_deg": 0.06833609004157294,
+        "max_tracking_error_m": 0.001066812151251385,
+        "residual_rms_rad": 0.0009795363133689985,
+        "return_total": 30.304298061085486,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.605688212231199,
+        "max_offset_change_m": 0.00731705952709336,
+        "max_tilt_deg": 5.292885798863817,
+        "domain": {
+          "arm_scale": 1.0106273699414758,
+          "claw_scale": 0.9927570103388994,
+          "floor_friction": 1.038829669782544,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.31889069088636135
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510004,
+        "route": "side",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.2191660811968363,
+        "final_tracking_error_m": 0.0003759184770850373,
+        "final_yaw_error_deg": 0.08134049075216028,
+        "max_tracking_error_m": 0.001335669081247713,
+        "residual_rms_rad": 0.0010660599858867417,
+        "return_total": 24.940175912201642,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9901138175821433,
+          "claw_scale": 1.0533663320215718,
+          "floor_friction": 0.9528914262078385,
+          "wrist_mass_kg": 0.1737935567485665,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510004,
+        "route": "side",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.21853493923456185,
+        "final_tracking_error_m": 0.00026985684480158655,
+        "final_yaw_error_deg": 0.08010115620502455,
+        "max_tracking_error_m": 0.000632876959494022,
+        "residual_rms_rad": 0.0007131215770807085,
+        "return_total": 24.947101087940585,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9901138175821433,
+          "claw_scale": 1.0533663320215718,
+          "floor_friction": 0.9528914262078385,
+          "wrist_mass_kg": 0.1737935567485665,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510005,
+        "route": "carry_forward",
+        "status": "reached",
+        "steps": 329,
+        "net_distance_m": 1.3177203219599418,
+        "final_tracking_error_m": 0.00013677411188052694,
+        "final_yaw_error_deg": 0.16246450508008592,
+        "max_tracking_error_m": 0.007195470904260501,
+        "residual_rms_rad": 0.0013996982476622893,
+        "return_total": 37.11547798697085,
+        "carry": true,
+        "delay_ticks": 0,
+        "min_finger_force_N": 15.646081066015036,
+        "max_offset_change_m": 0.006748740867129155,
+        "max_tilt_deg": 5.202474428221213,
+        "domain": {
+          "arm_scale": 1.0020758307141293,
+          "claw_scale": 0.9433348879200835,
+          "floor_friction": 0.9775443427804932,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3615747400261226
+        }
+      },
+      "deployed": {
+        "seed": 510005,
+        "route": "carry_forward",
+        "status": "reached",
+        "steps": 329,
+        "net_distance_m": 1.3176989536527086,
+        "final_tracking_error_m": 0.0003143938988579567,
+        "final_yaw_error_deg": 0.09294174939792535,
+        "max_tracking_error_m": 0.007203858625169056,
+        "residual_rms_rad": 0.0010062807756572442,
+        "return_total": 37.13489554077439,
+        "carry": true,
+        "delay_ticks": 0,
+        "min_finger_force_N": 15.650511012679551,
+        "max_offset_change_m": 0.006900869541887778,
+        "max_tilt_deg": 5.197345370246456,
+        "domain": {
+          "arm_scale": 1.0020758307141293,
+          "claw_scale": 0.9433348879200835,
+          "floor_friction": 0.9775443427804932,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3615747400261226
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510006,
+        "route": "retreat",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.4181658107445855,
+        "final_tracking_error_m": 0.0007024902526382928,
+        "final_yaw_error_deg": 0.014141899057419903,
+        "max_tracking_error_m": 0.0014202035687249537,
+        "residual_rms_rad": 0.0010181130922457858,
+        "return_total": 24.995819495284213,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0060300534355742,
+          "claw_scale": 0.9726987945911008,
+          "floor_friction": 0.9935103038677363,
+          "wrist_mass_kg": 0.5,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510006,
+        "route": "retreat",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.4181521371026674,
+        "final_tracking_error_m": 0.00016553605820039956,
+        "final_yaw_error_deg": 0.06977983434115266,
+        "max_tracking_error_m": 0.0004937163772085735,
+        "residual_rms_rad": 0.0006700300999810654,
+        "return_total": 24.998304193085914,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0060300534355742,
+          "claw_scale": 0.9726987945911008,
+          "floor_friction": 0.9935103038677363,
+          "wrist_mass_kg": 0.5,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510007,
+        "route": "turn",
+        "status": "reached",
+        "steps": 241,
+        "net_distance_m": 0.08464589542078921,
+        "final_tracking_error_m": 0.0004946373004434763,
+        "final_yaw_error_deg": 0.049397973685549254,
+        "max_tracking_error_m": 0.0012750933859607381,
+        "residual_rms_rad": 0.001038809153737278,
+        "return_total": 27.14491962971787,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9977781599369869,
+          "claw_scale": 1.0352084941336959,
+          "floor_friction": 0.9767351193495117,
+          "wrist_mass_kg": 0.34372215225108876,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510007,
+        "route": "turn",
+        "status": "reached",
+        "steps": 241,
+        "net_distance_m": 0.0840610194211985,
+        "final_tracking_error_m": 0.00019712312908951333,
+        "final_yaw_error_deg": 0.05679063355791846,
+        "max_tracking_error_m": 0.00047383993580255474,
+        "residual_rms_rad": 0.0006863549079743641,
+        "return_total": 27.14693493556085,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9977781599369869,
+          "claw_scale": 1.0352084941336959,
+          "floor_friction": 0.9767351193495117,
+          "wrist_mass_kg": 0.34372215225108876,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510008,
+        "route": "stand",
+        "status": "reached",
+        "steps": 129,
+        "net_distance_m": 0.0016837817017547286,
+        "final_tracking_error_m": 0.0016837817017547286,
+        "final_yaw_error_deg": 0.06013752235807831,
+        "max_tracking_error_m": 0.0016892034289082568,
+        "residual_rms_rad": 0.0010931552727812962,
+        "return_total": 17.025067963155166,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.005495547282487,
+          "claw_scale": 1.0243720650253207,
+          "floor_friction": 1.0233820586852205,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510008,
+        "route": "stand",
+        "status": "reached",
+        "steps": 129,
+        "net_distance_m": 0.00038222275530209944,
+        "final_tracking_error_m": 0.00038222275530209944,
+        "final_yaw_error_deg": 0.026670480625768916,
+        "max_tracking_error_m": 0.0003893295279029763,
+        "residual_rms_rad": 0.0007264801672775922,
+        "return_total": 17.02601458286455,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.005495547282487,
+          "claw_scale": 1.0243720650253207,
+          "floor_friction": 1.0233820586852205,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510009,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5475612522582417,
+        "final_tracking_error_m": 0.0006996458504029401,
+        "final_yaw_error_deg": 0.0277258207557192,
+        "max_tracking_error_m": 0.001518662047440845,
+        "residual_rms_rad": 0.0013582392508527255,
+        "return_total": 23.782216001946164,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.678297854041675,
+        "max_offset_change_m": 0.007463196790540676,
+        "max_tilt_deg": 5.185827637116613,
+        "domain": {
+          "arm_scale": 1.0093281765867168,
+          "claw_scale": 1.0301215240308783,
+          "floor_friction": 0.9666790153215847,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.380274412715877
+        }
+      },
+      "deployed": {
+        "seed": 510009,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5476087775061262,
+        "final_tracking_error_m": 0.00015206986665693937,
+        "final_yaw_error_deg": 0.06307819538380008,
+        "max_tracking_error_m": 0.0006458554562216421,
+        "residual_rms_rad": 0.0009681413055652205,
+        "return_total": 23.782565761317002,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.677991095468244,
+        "max_offset_change_m": 0.007342339143854275,
+        "max_tilt_deg": 5.185827637116613,
+        "domain": {
+          "arm_scale": 1.0093281765867168,
+          "claw_scale": 1.0301215240308783,
+          "floor_friction": 0.9666790153215847,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.380274412715877
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510010,
+        "route": "forward",
+        "status": "reached",
+        "steps": 261,
+        "net_distance_m": 0.7302724565280784,
+        "final_tracking_error_m": 0.000338911023137395,
+        "final_yaw_error_deg": 0.0783894494915149,
+        "max_tracking_error_m": 0.001239103072833091,
+        "residual_rms_rad": 0.001048184551124937,
+        "return_total": 30.43676890598603,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9867510187054168,
+          "claw_scale": 0.963907350531795,
+          "floor_friction": 0.9868326167272435,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510010,
+        "route": "forward",
+        "status": "reached",
+        "steps": 261,
+        "net_distance_m": 0.7303042281510077,
+        "final_tracking_error_m": 0.00021905602898621469,
+        "final_yaw_error_deg": 0.05883904684831533,
+        "max_tracking_error_m": 0.0007297656629714453,
+        "residual_rms_rad": 0.0007065482146615036,
+        "return_total": 30.440941887084474,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9867510187054168,
+          "claw_scale": 0.963907350531795,
+          "floor_friction": 0.9868326167272435,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510011,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.0991106669342184,
+        "final_tracking_error_m": 0.000339209201875224,
+        "final_yaw_error_deg": 0.10145782700533904,
+        "max_tracking_error_m": 0.0017066624076577613,
+        "residual_rms_rad": 0.0013732988867505137,
+        "return_total": 30.306047638769446,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.581804069890424,
+        "max_offset_change_m": 0.007327399103689445,
+        "max_tilt_deg": 5.223353914101676,
+        "domain": {
+          "arm_scale": 1.00348330547695,
+          "claw_scale": 0.9919759268069814,
+          "floor_friction": 0.9192839770859002,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35196821562107594
+        }
+      },
+      "deployed": {
+        "seed": 510011,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.09883684781196592,
+        "final_tracking_error_m": 0.00018084267977774423,
+        "final_yaw_error_deg": 0.06489789717250152,
+        "max_tracking_error_m": 0.0017081547726736643,
+        "residual_rms_rad": 0.0009795492362575566,
+        "return_total": 30.307777167185566,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.579738820427881,
+        "max_offset_change_m": 0.007330550185679545,
+        "max_tilt_deg": 5.216828586990286,
+        "domain": {
+          "arm_scale": 1.00348330547695,
+          "claw_scale": 0.9919759268069814,
+          "floor_friction": 0.9192839770859002,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35196821562107594
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510012,
+        "route": "side",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.2198439021393295,
+        "final_tracking_error_m": 0.00045757708504955103,
+        "final_yaw_error_deg": 0.06403521925162821,
+        "max_tracking_error_m": 0.0014937079942287828,
+        "residual_rms_rad": 0.0010447145300589745,
+        "return_total": 25.605578024060748,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0072418996228172,
+          "claw_scale": 0.9702592451632472,
+          "floor_friction": 0.9960512133818131,
+          "wrist_mass_kg": 0.17432609931590587,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510012,
+        "route": "side",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.21920663927740028,
+        "final_tracking_error_m": 0.00021227511849337692,
+        "final_yaw_error_deg": 0.07034232843759122,
+        "max_tracking_error_m": 0.0005420497870936133,
+        "residual_rms_rad": 0.000700458089938689,
+        "return_total": 25.611632314702415,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.0072418996228172,
+          "claw_scale": 0.9702592451632472,
+          "floor_friction": 0.9960512133818131,
+          "wrist_mass_kg": 0.17432609931590587,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510013,
+        "route": "carry_forward",
+        "status": "reached",
+        "steps": 254,
+        "net_distance_m": 0.9233375459988239,
+        "final_tracking_error_m": 0.00017883993874548562,
+        "final_yaw_error_deg": 0.1504709506249629,
+        "max_tracking_error_m": 0.006931445934080683,
+        "residual_rms_rad": 0.0014022639589860812,
+        "return_total": 28.992882252474782,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.695459555797427,
+        "max_offset_change_m": 0.006429843435731849,
+        "max_tilt_deg": 5.318890456327639,
+        "domain": {
+          "arm_scale": 1.0083761416959942,
+          "claw_scale": 0.9895548797191206,
+          "floor_friction": 1.086213233052847,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.31290578954497494
+        }
+      },
+      "deployed": {
+        "seed": 510013,
+        "route": "carry_forward",
+        "status": "reached",
+        "steps": 254,
+        "net_distance_m": 0.923317962881442,
+        "final_tracking_error_m": 0.0002334462135984196,
+        "final_yaw_error_deg": 0.09378466215085766,
+        "max_tracking_error_m": 0.006931445934080683,
+        "residual_rms_rad": 0.0010102714677012014,
+        "return_total": 29.006162373183578,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.69917811884639,
+        "max_offset_change_m": 0.006563847921161517,
+        "max_tilt_deg": 5.315667672621935,
+        "domain": {
+          "arm_scale": 1.0083761416959942,
+          "claw_scale": 0.9895548797191206,
+          "floor_friction": 1.086213233052847,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.31290578954497494
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510014,
+        "route": "retreat",
+        "status": "reached",
+        "steps": 179,
+        "net_distance_m": 0.4174266739657719,
+        "final_tracking_error_m": 0.0006940701181120414,
+        "final_yaw_error_deg": 0.01732464245807005,
+        "max_tracking_error_m": 0.0016566271662427207,
+        "residual_rms_rad": 0.0010105294929370237,
+        "return_total": 21.272942028041275,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9851893009968733,
+          "claw_scale": 0.9400201751286247,
+          "floor_friction": 1.0136018078372602,
+          "wrist_mass_kg": 0.5,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510014,
+        "route": "retreat",
+        "status": "reached",
+        "steps": 179,
+        "net_distance_m": 0.41739370062302705,
+        "final_tracking_error_m": 0.0002007290322752603,
+        "final_yaw_error_deg": 0.06585373071070393,
+        "max_tracking_error_m": 0.000944177492266842,
+        "residual_rms_rad": 0.0006690921038026337,
+        "return_total": 21.27691251838941,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9851893009968733,
+          "claw_scale": 0.9400201751286247,
+          "floor_friction": 1.0136018078372602,
+          "wrist_mass_kg": 0.5,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510015,
+        "route": "turn",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.06590316651611802,
+        "final_tracking_error_m": 0.0004604603538495419,
+        "final_yaw_error_deg": 0.07886104291828545,
+        "max_tracking_error_m": 0.0013558022557069364,
+        "residual_rms_rad": 0.0010434015204321802,
+        "return_total": 23.603235926726,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9827084006812322,
+          "claw_scale": 0.99351620976101,
+          "floor_friction": 1.0324782677756463,
+          "wrist_mass_kg": 0.4217856690821699,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510015,
+        "route": "turn",
+        "status": "reached",
+        "steps": 209,
+        "net_distance_m": 0.06649088014042448,
+        "final_tracking_error_m": 0.00025141369716117593,
+        "final_yaw_error_deg": 0.09500095312568287,
+        "max_tracking_error_m": 0.00044991265059024976,
+        "residual_rms_rad": 0.0006918317342134269,
+        "return_total": 23.607202055248262,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9827084006812322,
+          "claw_scale": 0.99351620976101,
+          "floor_friction": 1.0324782677756463,
+          "wrist_mass_kg": 0.4217856690821699,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510016,
+        "route": "stand",
+        "status": "reached",
+        "steps": 129,
+        "net_distance_m": 0.0006473126694308884,
+        "final_tracking_error_m": 0.0006473126694308884,
+        "final_yaw_error_deg": 0.019159504520756293,
+        "max_tracking_error_m": 0.0006473126694308884,
+        "residual_rms_rad": 0.001096435329819723,
+        "return_total": 17.02583960786574,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.008475002834173,
+          "claw_scale": 0.9992607389297848,
+          "floor_friction": 0.9357120083450936,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510016,
+        "route": "stand",
+        "status": "reached",
+        "steps": 129,
+        "net_distance_m": 0.0007109668643933068,
+        "final_tracking_error_m": 0.0007109668643933068,
+        "final_yaw_error_deg": 0.013753426532366404,
+        "max_tracking_error_m": 0.0008676520372858386,
+        "residual_rms_rad": 0.0007326095570841383,
+        "return_total": 17.02564424047332,
+        "carry": false,
+        "delay_ticks": 0,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 1.008475002834173,
+          "claw_scale": 0.9992607389297848,
+          "floor_friction": 0.9357120083450936,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510017,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5469746668928304,
+        "final_tracking_error_m": 0.0007087170918891738,
+        "final_yaw_error_deg": 0.03154884242378729,
+        "max_tracking_error_m": 0.0018070773243490492,
+        "residual_rms_rad": 0.0013582132760052727,
+        "return_total": 23.772985565717267,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.687218239204363,
+        "max_offset_change_m": 0.007180110700618396,
+        "max_tilt_deg": 5.22477537524479,
+        "domain": {
+          "arm_scale": 0.9896805253704523,
+          "claw_scale": 0.9410846024415473,
+          "floor_friction": 0.9029371063796362,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3656739192952281
+        }
+      },
+      "deployed": {
+        "seed": 510017,
+        "route": "carry_back",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.5470225214676374,
+        "final_tracking_error_m": 0.00014949347810012524,
+        "final_yaw_error_deg": 0.06806784732210926,
+        "max_tracking_error_m": 0.0007196176796279826,
+        "residual_rms_rad": 0.00096854568450448,
+        "return_total": 23.77382966306944,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.687073948060409,
+        "max_offset_change_m": 0.007018758576730956,
+        "max_tilt_deg": 5.207241771856539,
+        "domain": {
+          "arm_scale": 0.9896805253704523,
+          "claw_scale": 0.9410846024415473,
+          "floor_friction": 0.9029371063796362,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3656739192952281
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510018,
+        "route": "forward",
+        "status": "reached",
+        "steps": 254,
+        "net_distance_m": 0.7164868407673929,
+        "final_tracking_error_m": 0.0003148833334269441,
+        "final_yaw_error_deg": 0.08324514376489081,
+        "max_tracking_error_m": 0.0013056873362641123,
+        "residual_rms_rad": 0.0010746822587304646,
+        "return_total": 29.65310088217609,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9979946581932521,
+          "claw_scale": 1.0489684580096368,
+          "floor_friction": 0.9551432797212063,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510018,
+        "route": "forward",
+        "status": "reached",
+        "steps": 254,
+        "net_distance_m": 0.7165220475528996,
+        "final_tracking_error_m": 0.00022010389153013761,
+        "final_yaw_error_deg": 0.06511654067527596,
+        "max_tracking_error_m": 0.0013622191605494943,
+        "residual_rms_rad": 0.0007266454808522581,
+        "return_total": 29.656374377865994,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9979946581932521,
+          "claw_scale": 1.0489684580096368,
+          "floor_friction": 0.9551432797212063,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.35
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510019,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.0992091012330011,
+        "final_tracking_error_m": 0.0003683331043387843,
+        "final_yaw_error_deg": 0.0969063722990256,
+        "max_tracking_error_m": 0.0012958003912636408,
+        "residual_rms_rad": 0.001373229445564282,
+        "return_total": 30.30320129844207,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.576499805287867,
+        "max_offset_change_m": 0.00733243217790346,
+        "max_tilt_deg": 5.21675566882023,
+        "domain": {
+          "arm_scale": 0.9862235807055909,
+          "claw_scale": 0.9889829570816703,
+          "floor_friction": 0.9234400815504784,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3554650224184716
+        }
+      },
+      "deployed": {
+        "seed": 510019,
+        "route": "carry_turn",
+        "status": "reached",
+        "steps": 279,
+        "net_distance_m": 0.09892449298530957,
+        "final_tracking_error_m": 0.00017020967656527087,
+        "final_yaw_error_deg": 0.06217701694736053,
+        "max_tracking_error_m": 0.0012011666428772814,
+        "residual_rms_rad": 0.0009794940234892952,
+        "return_total": 30.305336989764392,
+        "carry": true,
+        "delay_ticks": 1,
+        "min_finger_force_N": 15.573141417065305,
+        "max_offset_change_m": 0.007335324245974217,
+        "max_tilt_deg": 5.208132092616884,
+        "domain": {
+          "arm_scale": 0.9862235807055909,
+          "claw_scale": 0.9889829570816703,
+          "floor_friction": 0.9234400815504784,
+          "wrist_mass_kg": 0.0,
+          "can_kg": 0.3554650224184716
+        }
+      }
+    },
+    {
+      "export": {
+        "seed": 510020,
+        "route": "side",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.2191675836302317,
+        "final_tracking_error_m": 0.0003837674616222807,
+        "final_yaw_error_deg": 0.08118351024453443,
+        "max_tracking_error_m": 0.0010240967876793087,
+        "residual_rms_rad": 0.0010542010530189237,
+        "return_total": 24.944605037327797,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9974445225438547,
+          "claw_scale": 0.9526645930956912,
+          "floor_friction": 0.8623166382040071,
+          "wrist_mass_kg": 0.4395996565981507,
+          "can_kg": 0.35
+        }
+      },
+      "deployed": {
+        "seed": 510020,
+        "route": "side",
+        "status": "reached",
+        "steps": 204,
+        "net_distance_m": 0.2185275411410325,
+        "final_tracking_error_m": 0.0002725332558003981,
+        "final_yaw_error_deg": 0.08079955526021897,
+        "max_tracking_error_m": 0.000780946297592257,
+        "residual_rms_rad": 0.0006996137208306018,
+        "return_total": 24.950631964408966,
+        "carry": false,
+        "delay_ticks": 1,
+        "min_finger_force_N": null,
+        "max_offset_change_m": 0.0,
+        "max_tilt_deg": 0.0,
+        "domain": {
+          "arm_scale": 0.9974445225438547,
+          "claw_scale": 0.9526645930956912,
+          "floor_friction": 0.8623166382040071,
+          "wrist_mass_kg": 0.4395996565981507,
+          "can_kg": 0.35
+        }
+      }
+    }
+  ],
+  "export": {
+    "reached": 20,
+    "n": 20,
+    "success_rate": 1.0,
+    "outcomes": {
+      "reached": 20
+    },
+    "carrying": 8,
+    "mean_error_m": 0.0005178492535708234
+  },
+  "deployed": {
+    "reached": 20,
+    "n": 20,
+    "success_rate": 1.0,
+    "outcomes": {
+      "reached": 20
+    },
+    "carrying": 8,
+    "mean_error_m": 0.00024367284660210025
+  }
+}

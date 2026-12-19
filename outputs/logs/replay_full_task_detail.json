@@ -1,0 +1,77 @@
+{
+  "trace": "outputs/traces/full_task.npz",
+  "sha256": "2057f1f3bb4e9cc8944b6a39a47a8d4bf98c9a4086b13b8ff172e95e7442fc36",
+  "mujoco": "3.17.0",
+  "detail": true,
+  "fridge": true,
+  "low": true,
+  "geom_mu": {
+    "left_pad_1": 1.55,
+    "left_pad_2": 1.55,
+    "right_pad_1": 1.55,
+    "right_pad_2": 1.55,
+    "floor": 1.0
+  },
+  "steps": 46030,
+  "sim_s": 92.06,
+  "snapshots": 4605,
+  "identical_snapshots": 4605,
+  "abs_tolerance": 1e-09,
+  "max_abs_error": {
+    "time": 0.0,
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "ctrl": 0.0
+  },
+  "first_bad_snapshot": null,
+  "warnings": 0,
+  "command_limit_excess": 0.0,
+  "verified": true,
+  "unexpected_contacts": 0,
+  "first_unexpected": null,
+  "support": {
+    "left_steps": 38589,
+    "right_steps": 39397,
+    "no_foot_steps": 1,
+    "min_pelvis_m": 0.48893992528501806,
+    "min_up_axis_z": 0.999996195123944,
+    "both_feet_final_step": true
+  },
+  "can": {
+    "bilateral_steps": 23365,
+    "peak_pad_N": [
+      16.32622819008671,
+      16.274133734862964
+    ],
+    "longest_unsupported_bilateral_grip_s": 45.36,
+    "feet_midpoint_net_m_during_grip": 4.000960826670897,
+    "max_lift_m": 0.03619142918365259,
+    "longest_grip_above_10cm_s": 0.0,
+    "table_A_steps": 15326,
+    "table_B_steps": 8020,
+    "terminal_B_support_without_pad_s": 15.392,
+    "final_3s_B_max_offset_m": 5.596268565529664e-07,
+    "final_xyz_m": [
+      -2.303689813081255,
+      0.20743413337983016,
+      0.5574973321694736
+    ],
+    "final_tilt_deg": 0.0006146446874472704
+  },
+  "door": {
+    "bilateral_handle_steps": 6736,
+    "peak_left_pad_N": [
+      46.88994336288883,
+      46.97644321936927
+    ],
+    "peak_rad": 1.4431670989205245,
+    "final_rad": -4.492996452095173e-05,
+    "opening_rad_with_two_pads": 1.3045102808590565,
+    "closing_rad_with_two_pads": 1.2815556238832109,
+    "min_handle_moment_Nm": -1.353489955995323,
+    "max_handle_moment_Nm": 1.079457384330635,
+    "handle_work_J": 1.0559434707548168,
+    "work_J_opening": 0.36293393523686945,
+    "work_J_closing": 0.6930095355179474
+  }
+}

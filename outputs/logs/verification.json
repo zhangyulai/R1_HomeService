@@ -1,0 +1,97 @@
+{
+  "benchmark": {
+    "passed": 20,
+    "trials": 20,
+    "repeat_metrics_identical": true,
+    "summary_sha256": "7c7cc48c9a77d14317af40e3c8dbdb252bae2b6b7fdcbf38920890859b32cd0e",
+    "files_checked": 20
+  },
+  "motor_replays": {
+    "stand": {
+      "steps": 9780,
+      "exact_snapshots": 979,
+      "max_body_speed_at_50Hz_rad_s": 2.1355127221595365,
+      "trace_sha256": "cf4b53ac40046604ae553af9d6e75fce23d6e2f05a0ac247e03cb0911ebdeea5"
+    },
+    "grasp": {
+      "steps": 5780,
+      "exact_snapshots": 580,
+      "max_body_speed_at_50Hz_rad_s": 2.1283279829866615,
+      "trace_sha256": "d859c169df0b90699810bf55cef28697a5f93e6deac7ddb3bfa2c30be1c47b33"
+    },
+    "walk": {
+      "steps": 9660,
+      "exact_snapshots": 968,
+      "max_body_speed_at_50Hz_rad_s": 4.415399918860007,
+      "trace_sha256": "a3c9450dcd765cb17714e26ff46422eb8b3c096957f2762833c494ed83931a8a"
+    },
+    "carry": {
+      "steps": 19540,
+      "exact_snapshots": 1956,
+      "max_body_speed_at_50Hz_rad_s": 4.131330030976105,
+      "trace_sha256": "6040a6ac40f0af948feb75aa9fb650f06c4e9eaee1ff311fc58207fcef7e4a17"
+    },
+    "table_to_table": {
+      "steps": 27220,
+      "exact_snapshots": 2724,
+      "max_body_speed_at_50Hz_rad_s": 4.131330030976105,
+      "trace_sha256": "ec9509b3de436fbbe21ba35457c53864bf4e1ced310ef9af4063b2b5393ad927"
+    },
+    "low_table": {
+      "steps": 29560,
+      "exact_snapshots": 2958,
+      "max_body_speed_at_50Hz_rad_s": 4.131330030976105,
+      "trace_sha256": "e0559066222aefa805aae34acc0ee0cf4bf75b44030d824542bf23429bd724b1"
+    },
+    "fridge": {
+      "steps": 11520,
+      "exact_snapshots": 1154,
+      "max_body_speed_at_50Hz_rad_s": 3.0690984916579427,
+      "trace_sha256": "b17a48ce672ce9394abfa974b3a171ed5053df792c779ea65dcba4467fe4a732"
+    },
+    "full_task": {
+      "steps": 46030,
+      "exact_snapshots": 4605,
+      "max_body_speed_at_50Hz_rad_s": 4.415399918860007,
+      "trace_sha256": "2057f1f3bb4e9cc8944b6a39a47a8d4bf98c9a4086b13b8ff172e95e7442fc36"
+    },
+    "R1_HomeService": {
+      "steps": 46030,
+      "exact_snapshots": 4605,
+      "max_body_speed_at_50Hz_rad_s": 4.415399918860007,
+      "trace_sha256": "2057f1f3bb4e9cc8944b6a39a47a8d4bf98c9a4086b13b8ff172e95e7442fc36"
+    },
+    "global_19121600": {
+      "steps": 46030,
+      "exact_snapshots": 4605,
+      "max_body_speed_at_50Hz_rad_s": 4.415448876487873,
+      "trace_sha256": "942139cf8e6d9f0090d4959aae3fffe9b5df986424fffa8e1e5dd54b4fcbee88"
+    },
+    "tabletop_demo": {
+      "steps": 5780,
+      "exact_snapshots": 580,
+      "max_body_speed_at_50Hz_rad_s": 2.1283279829866615,
+      "trace_sha256": "d859c169df0b90699810bf55cef28697a5f93e6deac7ddb3bfa2c30be1c47b33"
+    }
+  },
+  "videos": {
+    "R1_HomeService": {
+      "frames": 2763,
+      "duration_s": 92.1,
+      "timing_continuous": true,
+      "sha256": "e269eb5aebd5863dd470bfa3904b62553a78573115957cba12b50895ba8ea6e8"
+    },
+    "global_19121600": {
+      "frames": 2763,
+      "duration_s": 92.1,
+      "timing_continuous": true,
+      "sha256": "77452c9d95fe3ceeed281341a066c9c9d1d57dc1c971a2ba15b6eace0766730c"
+    },
+    "tabletop_demo": {
+      "frames": 348,
+      "duration_s": 11.6,
+      "timing_continuous": true,
+      "sha256": "bc5658561b41c1e3a054ea10f4648c90689ff0133ea5797939aa140387cc2279"
+    }
+  }
+}

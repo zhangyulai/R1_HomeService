@@ -1,0 +1,15 @@
+# CPython 3.10, Linux x86_64. MuJoCo simulation, live viewer and offline rendering.
+absl-py==2.5.1
+etils==1.13.0
+fsspec==2026.9.0
+glfw==2.11.1
+importlib_resources==7.1.0
+mujoco==3.17.0
+numpy==2.2.6
+pillow==12.3.0
+pyopengl==4.0.0
+pyyaml==6.0.3
+scipy==1.15.3
+typing_extensions==4.16.0
+websockets==16.1.1
+zipp==4.1.2

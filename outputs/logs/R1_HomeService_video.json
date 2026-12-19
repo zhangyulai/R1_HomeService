@@ -1,0 +1,14 @@
+{
+  "file": "outputs/videos/R1_HomeService.mp4",
+  "trace": "outputs/traces/R1_HomeService.npz",
+  "sha256": "e269eb5aebd5863dd470bfa3904b62553a78573115957cba12b50895ba8ea6e8",
+  "source_sha256": "2057f1f3bb4e9cc8944b6a39a47a8d4bf98c9a4086b13b8ff172e95e7442fc36",
+  "frames": 2763,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 92.1,
+  "sim_seconds": 92.05999999996685,
+  "codec": "h264_nvenc",
+  "camera": "auto"
+}

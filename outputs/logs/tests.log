@@ -1,0 +1,12 @@
+test_export (tests.test_service.Service) ... ok
+test_initial_free_body (tests.test_service.Service) ... ok
+test_nominal_and_blocked_route (tests.test_service.Service) ... ok
+test_safe_paths (tests.test_service.Service) ... ok
+test_timeout_recovery (tests.test_service.Service) ... ok
+test_too_far_to_grasp (tests.test_service.Service) ... ok
+test_velocity_envelope (tests.test_service.Service) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.150s
+
+OK

@@ -1,0 +1,389 @@
+<mujoco model="R1 Home Service">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="pelvis_link" content_type="model/stl" file="../robots/r1/meshes/pelvis_link.STL" />
+    <mesh name="left_hip_pitch_link" content_type="model/stl" file="../robots/r1/meshes/left_hip_pitch_link.STL" />
+    <mesh name="left_hip_roll_link" content_type="model/stl" file="../robots/r1/meshes/left_hip_roll_link.STL" />
+    <mesh name="left_hip_yaw_link" content_type="model/stl" file="../robots/r1/meshes/left_hip_yaw_link.STL" />
+    <mesh name="left_knee_collision" content_type="model/stl" file="../robots/r1/meshes/left_knee_collision.STL" />
+    <mesh name="left_ankle_A_link" content_type="model/stl" file="../robots/r1/meshes/left_ankle_A_link.STL" />
+    <mesh name="left_ankle_B_link" content_type="model/stl" file="../robots/r1/meshes/left_ankle_B_link.STL" />
+    <mesh name="right_hip_pitch_link" content_type="model/stl" file="../robots/r1/meshes/right_hip_pitch_link.STL" />
+    <mesh name="right_hip_roll_link" content_type="model/stl" file="../robots/r1/meshes/right_hip_roll_link.STL" />
+    <mesh name="right_hip_yaw_link" content_type="model/stl" file="../robots/r1/meshes/right_hip_yaw_link.STL" />
+    <mesh name="right_knee_collision" content_type="model/stl" file="../robots/r1/meshes/right_knee_collision.STL" />
+    <mesh name="right_ankle_A_link" content_type="model/stl" file="../robots/r1/meshes/right_ankle_A_link.STL" />
+    <mesh name="right_ankle_B_link" content_type="model/stl" file="../robots/r1/meshes/right_ankle_B_link.STL" />
+    <mesh name="imu_in_pelvis_link" content_type="model/stl" file="../robots/r1/meshes/imu_in_pelvis_link.STL" />
+    <mesh name="waist_roll_link" content_type="model/stl" file="../robots/r1/meshes/waist_roll_link.STL" />
+    <mesh name="waist_yaw_link" content_type="model/stl" file="../robots/r1/meshes/waist_yaw_link.STL" />
+    <mesh name="left_shoulder_pitch_link" content_type="model/stl" file="../robots/r1/meshes/left_shoulder_pitch_link.STL" />
+    <mesh name="left_shoulder_roll_link" content_type="model/stl" file="../robots/r1/meshes/left_shoulder_roll_link.STL" />
+    <mesh name="left_shoulder_yaw_link" content_type="model/stl" file="../robots/r1/meshes/left_shoulder_yaw_link.STL" />
+    <mesh name="left_elbow_link" content_type="model/stl" file="../robots/r1/meshes/left_elbow_link.STL" />
+    <mesh name="left_wrist_roll_link" content_type="model/stl" file="../robots/r1/meshes/left_socket.STL" />
+    <mesh name="right_shoulder_pitch_link" content_type="model/stl" file="../robots/r1/meshes/right_shoulder_pitch_link.STL" />
+    <mesh name="right_shoulder_roll_link" content_type="model/stl" file="../robots/r1/meshes/right_shoulder_roll_link.STL" />
+    <mesh name="right_shoulder_yaw_link" content_type="model/stl" file="../robots/r1/meshes/right_shoulder_yaw_link.STL" />
+    <mesh name="right_elbow_link" content_type="model/stl" file="../robots/r1/meshes/right_elbow_link.STL" />
+    <mesh name="right_wrist_roll_link" content_type="model/stl" file="../robots/r1/meshes/right_socket.STL" />
+    <mesh name="head_pitch_link" content_type="model/stl" file="../robots/r1/meshes/head_pitch_link.STL" />
+    <mesh name="head_yaw_link" content_type="model/stl" file="../robots/r1/meshes/head_yaw_link.STL" />
+    <material name="optics_shell" rgba=".71 .75 .8 1" specular=".34" shininess=".32" emission="0" />
+    <material name="optics_edge" rgba=".37 .42 .48 1" specular=".34" shininess=".32" emission="0" />
+    <material name="optics_mount" rgba=".21 .24 .28 1" specular=".34" shininess=".32" emission="0" />
+    <material name="optics_black" rgba=".049 .061 .077 1" specular=".34" shininess=".32" emission="0" />
+    <material name="optics_glass" rgba=".045 .14 .235 1" specular=".8" shininess=".65" emission="0" />
+    <material name="optics_pupil" rgba=".009 .025 .043 1" specular=".8" shininess=".65" emission="0" />
+    <material name="optics_led" rgba=".1 .93 .70 1" specular=".34" shininess=".32" emission=".52" />
+    <material name="optics_glint" rgba=".32 .70 .93 1" specular=".8" shininess=".65" emission="0" />
+    <mesh name="Dex1_base_link" file="../robots/dex1/Dex1_base_link.STL" />
+    <material name="home_trim" rgba="0.933333333 0.91372549 0.874509804 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_stone" rgba="0.901960784 0.878431373 0.839215686 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_steel" rgba="0.650980392 0.662745098 0.647058824 1" specular="0.6" shininess=".35" emission="0.01" />
+    <material name="home_inox" rgba="0.780392157 0.796078431 0.784313725 1" specular="0.6" shininess=".35" emission="0.01" />
+    <material name="home_brass" rgba="0.682352941 0.525490196 0.317647059 1" specular="0.6" shininess=".35" emission="0.01" />
+    <material name="home_metal" rgba="0.215686275 0.223529412 0.207843137 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_black" rgba="0.0862745098 0.0980392157 0.0941176471 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_walnut" rgba="0.415686275 0.262745098 0.160784314 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_maple" rgba="0.678431373 0.458823529 0.266666667 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_amber" rgba="0.792156863 0.443137255 0.164705882 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_red" rgba="0.725490196 0.196078431 0.129411765 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_almond" rgba="0.882352941 0.819607843 0.674509804 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_olive" rgba="0.454901961 0.494117647 0.262745098 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_ink" rgba="0.203921569 0.274509804 0.298039216 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_ocean" rgba="0.231372549 0.419607843 0.435294118 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_clay" rgba="0.784313725 0.411764706 0.305882353 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_blush" rgba="0.941176471 0.760784314 0.615686275 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_lime" rgba="0.568627451 0.650980392 0.294117647 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_cream" rgba="1 0.97254902 0.937254902 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_white" rgba="0.964705882 0.97254902 0.949019608 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_leaf" rgba="0.278431373 0.482352941 0.266666667 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_leaf2" rgba="0.149019608 0.305882353 0.203921569 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_tv" rgba="0.0784313725 0.117647059 0.145098039 1" specular="0.6" shininess=".35" emission="0.01" />
+    <material name="home_slate" rgba="0.270588235 0.345098039 0.384313725 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_whiteware" rgba="0.960784314 0.941176471 0.847058824 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_berry" rgba="0.419607843 0.254901961 0.274509804 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_linen" rgba="0.874509804 0.796078431 0.701960784 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_coffee" rgba="0.250980392 0.141176471 0.0666666667 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_night" rgba="0.133333333 0.188235294 0.223529412 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_sage" rgba="0.388235294 0.48627451 0.447058824 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_wheat" rgba="0.917647059 0.77254902 0.501960784 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_brown" rgba="0.223529412 0.152941176 0.137254902 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_green" rgba="0.11372549 0.298039216 0.258823529 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_charcoal" rgba="0.149019608 0.164705882 0.164705882 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_grid" rgba="0.784313725 0.764705882 0.717647059 1" specular="0.075" shininess=".35" emission="0.01" />
+    <material name="home_led" rgba="1 0.956862745 0.811764706 1" specular="0.06" shininess=".35" emission="0.95" />
+    <material name="home_sunlit" rgba="1 0.945098039 0.792156863 1" specular="0.06" shininess=".35" emission="0.7" />
+    <material name="home_leather" rgba="0.556862745 0.31372549 0.2 1" specular="0.19" shininess=".35" emission="0.01" />
+    <material name="home_ceiling" rgba="1 0.976470588 0.937254902 1" specular="0.06" shininess=".35" emission="0.23" />
+    <material name="home_plaster" rgba="1 0.984313725 0.956862745 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_oak" rgba="1 1 1 1" specular="0.06" shininess=".35" emission="0.08" />
+    <material name="home_marble" rgba="0.980392157 0.968627451 0.933333333 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_rug" rgba="1 1 1 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_cushion" rgba="1 0.937254902 0.866666667 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_couch" rgba="0.945098039 0.874509804 0.784313725 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_flax" rgba="0.97254902 0.945098039 0.909803922 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_onyx" rgba="1 1 1 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_limestone" rgba="0.941176471 0.905882353 0.843137255 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_craie" rgba="0.905882353 0.843137255 0.729411765 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_teal" rgba="0.301960784 0.498039216 0.48627451 1" specular="0.06" shininess=".35" emission="0.03" />
+    <material name="home_kashmir" rgba="0.733333333 0.317647059 0.231372549 1" specular="0.06" shininess=".35" emission="0.03" />
+    <texture type="2d" name="home_tex_oak_day" file="../textures/oak_day.png" />
+    <material name="home_woodfloor" rgba="1 1 1 1" specular="0.06" shininess=".35" emission="0.01" texture="home_tex_oak_day" />
+    <material name="home_ink_tv" rgba="0.0705882353 0.11372549 0.145098039 1" specular="0.35" shininess=".35" emission="0.01" />
+    <mesh name="service_floor" file="../furniture/service_floor.obj" />
+    <material name="svc_graphite" rgba="0.077 0.10 0.12 1" specular="0.5" shininess=".54" emission="0" />
+    <material name="svc_silver" rgba=".49 .57 .62 1" specular="0.73" shininess=".54" emission="0" />
+    <material name="svc_ice" rgba=".84 .93 .96 1" specular="0.1" shininess=".54" emission="0" />
+    <material name="svc_slate" rgba=".16 .22 .25 1" specular="0.38" shininess=".54" emission="0" />
+    <material name="svc_trim" rgba=".85 .57 .24 1" specular="0.7" shininess=".54" emission="0" />
+    <material name="svc_display" rgba=".11 .86 .97 1" specular="0.05" shininess=".54" emission=".55" />
+    <texture name="cola_art" type="2d" file="../objects/cola_can/cola.png" />
+    <material name="cola_wrap" texture="cola_art" specular=".38" shininess=".55" />
+    <material name="cola_chrome" rgba=".78 .815 .845 1" specular=".96" shininess=".48" />
+    <material name="cola_cap" rgba=".52 .56 .60 1" specular=".72" shininess=".35" />
+    <material name="cola_score" rgba=".24 .26 .28 1" specular=".65" shininess=".26" />
+  </asset>
+  <worldbody>
+    <body name="pelvis" pos="0 0 0.751">
+      <inertial pos="0.0269881 0.000184581 -0.0704106" quat="0.703476 0.707138 -0.0498219 0.0509351" mass="2.25001" diaginertia="0.00646721 0.00620017 0.00381749" />
+      <joint name="floating_base_joint" type="free" />
+      <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="pelvis_link" group="3" />
+      <geom pos="0.0762025 2.19914e-05 -0.0884315" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="imu_in_pelvis_link" group="3" />
+      <body name="left_hip_pitch_link" pos="0.0325 0.0704672 -0.0902351" quat="0.976296 -0.21644 0 0">
+        <inertial pos="-0.003907 0.0415 -0.043716" quat="0.977607 0.186708 0.0209888 0.0947863" mass="0.935482" diaginertia="0.00105051 0.000997373 0.000565117" />
+        <joint name="left_hip_pitch_joint" range="-2.932153143 2.548180708" actuatorfrcrange="-60 60" axis="0 1 0" armature=".014" damping=".15" />
+        <geom type="mesh" rgba="0 0 0 0" mesh="left_hip_pitch_link" group="3" />
+        <body name="left_hip_roll_link" pos="0.0248 0.045 -0.053" quat="0.976296 0.21644 0 0">
+          <inertial pos="-0.008002 -0.00206 -0.032798" quat="0.917982 -0.152984 0.363871 0.0387668" mass="0.207609" diaginertia="0.000298715 0.000236156 0.000181129" />
+          <joint name="left_hip_roll_joint" range="-1.047197551 1.745329252" actuatorfrcrange="-60 60" axis="1 0 0" armature=".014" damping=".15" />
+          <geom type="mesh" rgba="0 0 0 0" mesh="left_hip_roll_link" group="3" />
+          <body name="left_hip_yaw_link" pos="-0.0194507 -0.0006 -0.0618">
+            <inertial pos="-0.010059 -0.004848 -0.093609" quat="0.64872 0.0354742 0.0856084 0.755364" mass="1.73967" diaginertia="0.0083895 0.00828665 0.00127385" />
+            <joint name="left_hip_yaw_joint" range="-2.7402 2.7402" actuatorfrcrange="-60 60" axis="0 0 1" armature=".014" damping=".15" />
+            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_hip_yaw_link" group="3" />
+            <body name="left_knee_link" pos="-0.02315 0.01866 -0.159301">
+              <inertial pos="-0.00946428 -0.0182147 -0.135746" quat="0.678998 -0.0104211 0.029549 0.733471" mass="2.37477" diaginertia="0.0128449 0.0125305 0.00195841" />
+              <joint name="left_knee_joint" range="-0.174532925 2.42600766" actuatorfrcrange="-60 60" axis="0 1 0" armature=".014" damping=".15" />
+              <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_knee_collision" group="3" />
+              <geom pos="0.0137908 -0.0205811 -0.0965262" quat="0.999002 0 0.0446656 0" type="mesh" rgba="0 0 0 0" mesh="left_ankle_A_link" group="3" />
+              <geom pos="0.00785625 -0.0205811 -0.162761" quat="0.999002 0 0.0446656 0" type="mesh" rgba="0 0 0 0" mesh="left_ankle_B_link" group="3" />
+              <body name="left_ankle_pitch_link" pos="-0.0168139 -0.0205811 -0.309175">
+                <inertial pos="-0.000104 0 -0.00772" quat="0.707107 0 0 0.707107" mass="0.071231" diaginertia="1.2e-05 7e-06 7e-06" />
+                <joint name="left_ankle_pitch_joint" range="-0.87266 0.57596" actuatorfrcrange="-50 50" axis="0 1 0" armature=".014" damping=".15" />
+                <body name="left_ankle_roll_link">
+                  <inertial pos="0.0296647 0 -0.0326975" quat="0 0.737468 0 0.675382" mass="0.481688" diaginertia="0.00126935 0.00121244 0.000230475" />
+                  <joint name="left_ankle_roll_joint" range="-0.2618 0.2618" actuatorfrcrange="-50 50" axis="1 0 0" armature=".014" damping=".15" />
+                  <geom name="left_foot" type="box" pos=".04 0 -.04125" size=".094 .0355 .012" condim="4" friction="1.0 .008 .0001" solref=".006 1" solimp=".95 .99 .001" group="3" rgba="0 0 0 0" />
+                  <site name="left_sole" pos=".04 0 -.05325" size=".002" rgba="0 0 0 0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_hip_pitch_link" pos="0.0325 -0.0704672 -0.0902351" quat="0.976296 0.21644 0 0">
+        <inertial pos="-0.003907 -0.0415 -0.043716" quat="0.977607 -0.186708 0.0209888 -0.0947863" mass="0.935482" diaginertia="0.00105051 0.000997373 0.000565117" />
+        <joint name="right_hip_pitch_joint" range="-2.932153143 2.548180708" actuatorfrcrange="-60 60" axis="0 1 0" armature=".014" damping=".15" />
+        <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_hip_pitch_link" group="3" />
+        <body name="right_hip_roll_link" pos="0.0248 -0.045 -0.053" quat="0.976296 -0.21644 0 0">
+          <inertial pos="-0.008002 0.00206 -0.032798" quat="0.917982 0.152984 0.363871 -0.0387668" mass="0.207609" diaginertia="0.000298715 0.000236156 0.000181129" />
+          <joint name="right_hip_roll_joint" range="-1.745329252 1.047197551" actuatorfrcrange="-60 60" axis="1 0 0" armature=".014" damping=".15" />
+          <geom type="mesh" rgba="0 0 0 0" mesh="right_hip_roll_link" group="3" />
+          <body name="right_hip_yaw_link" pos="-0.0194507 0.0006 -0.0618">
+            <inertial pos="-0.010059 0.004848 -0.093609" quat="0.755364 0.0856084 0.0354742 0.64872" mass="1.73967" diaginertia="0.0083895 0.00828665 0.00127385" />
+            <joint name="right_hip_yaw_joint" range="-2.7402 2.7402" actuatorfrcrange="-60 60" axis="0 0 1" armature=".014" damping=".15" />
+            <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_hip_yaw_link" group="3" />
+            <body name="right_knee_link" pos="-0.02315 -0.01866 -0.159301">
+              <inertial pos="-0.00946428 0.0182147 -0.135746" quat="0.733471 0.029549 -0.0104211 0.678998" mass="2.37477" diaginertia="0.0128449 0.0125305 0.00195841" />
+              <joint name="right_knee_joint" range="-0.17453 2.42600766" actuatorfrcrange="-60 60" axis="0 1 0" armature=".014" damping=".15" />
+              <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_knee_collision" group="3" />
+              <geom pos="0.0137908 0.0205811 -0.0965262" quat="0.999002 0 0.0446656 0" type="mesh" rgba="0 0 0 0" mesh="right_ankle_A_link" group="3" />
+              <geom pos="0.00785625 0.0205811 -0.162761" quat="0.999002 0 0.0446656 0" type="mesh" rgba="0 0 0 0" mesh="right_ankle_B_link" group="3" />
+              <body name="right_ankle_pitch_link" pos="-0.0168139 0.0205811 -0.309175">
+                <inertial pos="-0.000104 0 -0.00772" quat="0.707107 0 0 0.707107" mass="0.071231" diaginertia="1.2e-05 7e-06 7e-06" />
+                <joint name="right_ankle_pitch_joint" range="-0.87266 0.57596" actuatorfrcrange="-50 50" axis="0 1 0" armature=".014" damping=".15" />
+                <body name="right_ankle_roll_link">
+                  <inertial pos="0.0296647 0 -0.0326975" quat="0 0.737468 0 0.675382" mass="0.481688" diaginertia="0.00126935 0.00121244 0.000230475" />
+                  <joint name="right_ankle_roll_joint" range="-0.261799388 0.261799388" actuatorfrcrange="-50 50" axis="1 0 0" armature=".014" damping=".15" />
+                  <geom name="right_foot" type="box" pos=".04 0 -.04125" size=".094 .0355 .012" condim="4" friction="1.0 .008 .0001" solref=".006 1" solimp=".95 .99 .001" group="3" rgba="0 0 0 0" />
+                  <site name="right_sole" pos=".04 0 -.05325" size=".002" rgba="0 0 0 0" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="waist_roll_link">
+        <inertial pos="0.030601 0 0.004788" quat="0.999992 0 -0.00390592 0" mass="0.920736" diaginertia="0.000806008 0.000734 0.000677992" />
+        <joint name="waist_roll_joint" range="-0.5236 0.5236" actuatorfrcrange="-60 60" axis="1 0 0" armature=".014" damping=".15" />
+        <geom pos="0.0325 0 0.049" type="mesh" rgba="0 0 0 0" mesh="waist_roll_link" group="3" />
+        <body name="waist_yaw_link" pos="0.0325 0 0.049">
+          <inertial pos="-0.000648 -5.2e-05 0.144497" quat="0.999887 -0.00306535 -0.0143494 -0.00317387" mass="6.0242" diaginertia="0.0609794 0.0506456 0.024571" />
+          <joint name="waist_yaw_joint" range="-2.618 2.618" actuatorfrcrange="-60 60" axis="0 0 1" armature=".014" damping=".15" />
+          <geom type="mesh" rgba="0 0 0 0" mesh="waist_yaw_link" group="3" />
+          <body name="left_shoulder_pitch_link" pos="0 0.085688 0.19749" quat="0.99144 0.130561 0 0">
+            <inertial pos="0.00294386 0.0447687 -0.0228687" quat="0.933514 0.315801 -0.107611 0.131308" mass="0.83795" diaginertia="0.000664554 0.000644431 0.000530845" />
+            <joint name="left_shoulder_pitch_joint" range="-3.1416 2.0944" actuatorfrcrange="-60 60" axis="0 1 0" armature=".004" damping=".08" />
+            <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_shoulder_pitch_link" group="3" />
+            <body name="left_shoulder_roll_link" pos="0.03445 0.047132 -0.025693" quat="0.99144 -0.130561 0 0">
+              <inertial pos="-0.037828 0.003967 -0.066496" quat="0.704928 -0.0676665 -0.0976962 0.699252" mass="0.740212" diaginertia="0.00108994 0.000995148 0.000547915" />
+              <joint name="left_shoulder_roll_joint" range="-0.22689 2.4784" actuatorfrcrange="-60 60" axis="1 0 0" armature=".004" damping=".08" />
+              <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_shoulder_roll_link" group="3" />
+              <body name="left_shoulder_yaw_link" pos="-0.03445 0.0043 -0.10835">
+                <inertial pos="0.013143 -0.004355 -0.072948" quat="0.944453 -0.083861 -0.114993 0.29623" mass="0.738441" diaginertia="0.000862551 0.000851784 0.000435665" />
+                <joint name="left_shoulder_yaw_joint" range="-1.9199 1.9199" actuatorfrcrange="-33 33" axis="0 0 1" armature=".004" damping=".08" />
+                <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_shoulder_yaw_link" group="3" />
+                <body name="left_elbow_link" pos="0.016191 0.026461 -0.082858">
+                  <inertial pos="0.072371 -0.024612 -0.011566" quat="0.590431 0.585259 0.4407 0.338595" mass="0.759419" diaginertia="0.000969031 0.000938046 0.000470923" />
+                  <joint name="left_elbow_joint" range="-0.97564 2.1852" actuatorfrcrange="-33 33" axis="0 1 0" armature=".004" damping=".08" />
+                  <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_elbow_link" group="3" />
+                  <body name="left_wrist_roll_link" pos="0.11218 -0.03002 -0.011702">
+                    <inertial mass="0.12893806788720447" pos="0.03037591383 0.001930674895 0.0005161733551" fullinertia="6.357835819e-05 7.790655383e-05 7.547321511e-05 -3.462238707e-06 -2.612919965e-08 -9.03198512e-09" />
+                    <joint name="left_wrist_roll_joint" range="-1.9199 1.9199" actuatorfrcrange="-33 33" axis="1 0 0" armature=".004" damping=".08" />
+                    <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="left_wrist_roll_link" group="3" />
+                    <body pos=".066 0 0" name="left_Dex1_base_link">
+                      <inertial pos="0.038124 -5.1021E-05 7.257E-05" mass="0.3649" fullinertia="0.00013059 9.1848E-05 7.1401E-05 6.8208E-08 -8.5905E-08 -5.2808E-07" />
+                      <geom name="left_dex_housing" type="mesh" mesh="Dex1_base_link" group="3" rgba="0 0 0 0" />
+                      <site name="left_gripper_tcp" pos=".115 0 0" size=".002" rgba="0 0 0 0" />
+                      <frame name="left_optics_frame" pos="0.049 0 0.071" xyaxes="0 -1 0 .73 0 .68">
+                        <camera name="left_wrist_camera" mode="fixed" fovy="87" />
+                      </frame>
+                      <body pos="0.0633 0.023916 0.010658" name="left_Dex1_finger_link_1">
+                        <inertial pos="0.010081 -0.013559 -0.00195" mass="0.092189" fullinertia="2.5828E-05 1.5329E-05 3.671E-05 -5.9643E-07 7.4348E-07 -7.9102E-08" />
+                        <joint name="left_finger_1" type="slide" axis="0 -1 0" range="0 .0425" limited="true" damping="1" armature=".004" />
+                        <geom type="box" name="left_pad_1" pos="0.0517 -0.029916 -0.010658" size=".026 .006 .0145" condim="4" friction="1.55 .011 .0001" solref=".004 1" solimp=".97 .996 .0005" priority="2" group="3" rgba="0 0 0 0" />
+                        <geom type="box" name="left_carrier_1" pos="0.0177 -0.035416 -0.010658" size=".008 .0045 .014" group="3" rgba="0 0 0 0" />
+                      </body>
+                      <body pos="0.0633 -0.023916 -0.010658" name="left_Dex1_finger_link_2">
+                        <inertial pos="0.010081 0.013559 0.00195" mass="0.092189" fullinertia="2.5828E-05 1.5329E-05 3.671E-05 5.9643E-07 -7.4348E-07 -7.9102E-08" />
+                        <joint name="left_finger_2" type="slide" axis="0 1 0" range="0 .0425" limited="true" damping="1" armature=".004" />
+                        <geom type="box" name="left_pad_2" pos="0.0517 0.029916 0.010658" size=".026 .006 .0145" condim="4" friction="1.55 .011 .0001" solref=".004 1" solimp=".97 .996 .0005" priority="2" group="3" rgba="0 0 0 0" />
+                        <geom type="box" name="left_carrier_2" pos="0.0177 0.035416 0.010658" size=".008 .0045 .014" group="3" rgba="0 0 0 0" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="right_shoulder_pitch_link" pos="0 -0.085688 0.19749" quat="0.99144 -0.130561 0 0">
+            <inertial pos="0.00294386 -0.0447687 -0.0228687" quat="0.933514 -0.315801 -0.107611 -0.131308" mass="0.83795" diaginertia="0.000664554 0.000644431 0.000530845" />
+            <joint name="right_shoulder_pitch_joint" range="-3.1416 2.0944" actuatorfrcrange="-60 60" axis="0 1 0" armature=".004" damping=".08" />
+            <geom type="mesh" rgba="0 0 0 0" mesh="right_shoulder_pitch_link" group="3" />
+            <body name="right_shoulder_roll_link" pos="0.03445 -0.047132 -0.025693" quat="0.99144 0.130561 0 0">
+              <inertial pos="-0.037828 -0.003967 -0.066496" quat="0.699252 -0.0976962 -0.0676665 0.704928" mass="0.740212" diaginertia="0.00108994 0.000995148 0.000547915" />
+              <joint name="right_shoulder_roll_joint" range="-2.47849 0.2268" actuatorfrcrange="-60 60" axis="1 0 0" armature=".004" damping=".08" />
+              <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_shoulder_roll_link" group="3" />
+              <body name="right_shoulder_yaw_link" pos="-0.03445 -0.0043 -0.10835">
+                <inertial pos="0.013143 0.004355 -0.072948" quat="0.944453 0.083861 -0.114993 -0.29623" mass="0.738441" diaginertia="0.000862551 0.000851784 0.000435665" />
+                <joint name="right_shoulder_yaw_joint" range="-1.9199 1.9199" actuatorfrcrange="-33 33" axis="0 0 1" armature=".004" damping=".08" />
+                <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_shoulder_yaw_link" group="3" />
+                <body name="right_elbow_link" pos="0.016191 -0.026461 -0.082858">
+                  <inertial pos="0.072371 0.024612 -0.011566" quat="0.338595 0.4407 0.585259 0.590431" mass="0.759419" diaginertia="0.000969031 0.000938046 0.000470923" />
+                  <joint name="right_elbow_joint" range="-0.97564 2.1852" actuatorfrcrange="-33 33" axis="0 1 0" armature=".004" damping=".08" />
+                  <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_elbow_link" group="3" />
+                  <body name="right_wrist_roll_link" pos="0.11218 0.03002 -0.011702">
+                    <inertial mass="0.1289371880916625" pos="0.03037555266 -0.001930203022 0.0005160624987" fullinertia="6.357689359e-05 7.790643567e-05 7.547109944e-05 3.460960497e-06 -2.747989603e-08 9.293576269e-09" />
+                    <joint name="right_wrist_roll_joint" range="-1.9199 1.9199" actuatorfrcrange="-33 33" axis="1 0 0" armature=".004" damping=".08" />
+                    <geom pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="right_wrist_roll_link" group="3" />
+                    <body pos=".066 0 0" name="right_Dex1_base_link">
+                      <inertial pos="0.038124 -5.1021E-05 7.257E-05" mass="0.3649" fullinertia="0.00013059 9.1848E-05 7.1401E-05 6.8208E-08 -8.5905E-08 -5.2808E-07" />
+                      <geom name="right_dex_housing" type="mesh" mesh="Dex1_base_link" group="3" rgba="0 0 0 0" />
+                      <site name="right_gripper_tcp" pos=".115 0 0" size=".002" rgba="0 0 0 0" />
+                      <frame name="right_optics_frame" pos="0.049 0 0.071" xyaxes="0 -1 0 .73 0 .68">
+                        <camera name="right_wrist_camera" mode="fixed" fovy="87" />
+                      </frame>
+                      <body pos="0.0633 0.023916 0.010658" name="right_Dex1_finger_link_1">
+                        <inertial pos="0.010081 -0.013559 -0.00195" mass="0.092189" fullinertia="2.5828E-05 1.5329E-05 3.671E-05 -5.9643E-07 7.4348E-07 -7.9102E-08" />
+                        <joint name="right_finger_1" type="slide" axis="0 -1 0" range="0 .0425" limited="true" damping="1" armature=".004" />
+                        <geom type="box" name="right_pad_1" pos="0.0517 -0.029916 -0.010658" size=".026 .006 .0145" condim="4" friction="1.55 .011 .0001" solref=".004 1" solimp=".97 .996 .0005" priority="2" group="3" rgba="0 0 0 0" />
+                        <geom type="box" name="right_carrier_1" pos="0.0177 -0.035416 -0.010658" size=".008 .0045 .014" group="3" rgba="0 0 0 0" />
+                      </body>
+                      <body pos="0.0633 -0.023916 -0.010658" name="right_Dex1_finger_link_2">
+                        <inertial pos="0.010081 0.013559 0.00195" mass="0.092189" fullinertia="2.5828E-05 1.5329E-05 3.671E-05 5.9643E-07 -7.4348E-07 -7.9102E-08" />
+                        <joint name="right_finger_2" type="slide" axis="0 1 0" range="0 .0425" limited="true" damping="1" armature=".004" />
+                        <geom type="box" name="right_pad_2" pos="0.0517 0.029916 0.010658" size=".026 .006 .0145" condim="4" friction="1.55 .011 .0001" solref=".004 1" solimp=".97 .996 .0005" priority="2" group="3" rgba="0 0 0 0" />
+                        <geom type="box" name="right_carrier_2" pos="0.0177 0.035416 0.010658" size=".008 .0045 .014" group="3" rgba="0 0 0 0" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="head_pitch_link" pos="-0.006 0.03155 0.255">
+            <inertial pos="-6.956e-05 -0.0307797 0.0805859" quat="0.999952 0.00642085 -0.00613861 -0.00401818" mass="0.503913" diaginertia="0.00096003 0.000913512 0.000453408" />
+            <joint name="head_pitch_joint" range="-0.62832 0.62832" actuatorfrcrange="-33 33" axis="0 1 0" armature=".004" damping=".08" />
+            <geom type="mesh" rgba="0 0 0 0" mesh="head_pitch_link" group="3" />
+            <body name="head_yaw_link" pos="0.0010126 -0.03155 0.1165">
+              <inertial pos="0.0221166 -4.725e-05 0.00199411" quat="0.00116008 0.901357 0.00238347 0.433068" mass="0.714322" diaginertia="0.00205103 0.00202452 0.00144527" />
+              <joint name="head_yaw_joint" range="-2.0071 2.0071" actuatorfrcrange="-0.86 0.86" axis="0 0 1" armature=".004" damping=".08" />
+              <geom quat="1 0 0 0" type="mesh" rgba="0 0 0 0" mesh="head_yaw_link" group="3" />
+              <camera name="head_camera" pos=".098 0 .004" xyaxes="0 -1 0 .469 0 .883" fovy="90" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <camera name="follow" mode="track" pos="-1.8 -2.3 1.18" xyaxes=".787 -.617 0 .21 .268 .94" fovy="41" />
+    </body>
+    <geom name="floor" type="plane" size="4 3 .1" friction="1 .006 .0001" solref=".006 1" solimp=".97 .999 .001" rgba="0 0 0 0" />
+    <light name="home_sun" type="directional" pos="2.45 5.18 5" dir="-.4 -.85 -.82" castshadow="true" diffuse=".446 .41 .36" specular=".24 .23 .19" />
+    <light name="home_soft" type="directional" pos="-2 1 3" dir=".25 .33 -.88" castshadow="false" diffuse=".29 .302 .34" specular=".07 .08 .09" />
+    <light name="home_spot0" pos="-2.5 -0.32 2.67" dir="0 0 -1" cutoff="68" exponent="9" attenuation=".9 .04 .19" castshadow="false" diffuse=".39 .296 .185" specular=".05 .04 .035" />
+    <light name="home_spot1" pos="2.05 -0.12 2.67" dir="0 0 -1" cutoff="68" exponent="9" attenuation=".9 .04 .19" castshadow="false" diffuse=".39 .296 .185" specular=".05 .04 .035" />
+    <light name="home_spot2" pos="-0.1 2.08 2.67" dir="0 0 -1" cutoff="68" exponent="9" attenuation=".9 .04 .19" castshadow="false" diffuse=".39 .296 .185" specular=".05 .04 .035" />
+    <light name="home_spot3" pos="3 1.8 2.67" dir="0 0 -1" cutoff="68" exponent="9" attenuation=".9 .04 .19" castshadow="false" diffuse=".39 .296 .185" specular=".05 .04 .035" />
+    <geom name="apt_west" type="box" pos="-4.055 0 1.55" size="0.055 3 1.55" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_east" type="box" pos="4.055 0 1.55" size="0.055 3 1.55" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_north" type="box" pos="0 3.055 1.55" size="4 0.055 1.55" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_south" type="box" pos="0 -3.055 1.55" size="4 0.055 1.55" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_sofa" type="box" pos="-3.565 0.05 0.43" size="0.405 1.18 0.43" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_console" type="box" pos="-2.75 2.665 0.295" size="1.01 0.25 0.295" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_palm" type="box" pos="-3.54 1.81 0.78" size="0.245 0.25 0.78" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_lamp" type="box" pos="-3.55 -1.57 0.76" size="0.235 0.235 0.76" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_galley" type="box" pos="3.595 0 0.465" size="0.4 2.95 0.465" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_island" type="box" pos="2.432 1.94 0.46" size="0.414 0.805 0.46" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_plant" type="box" pos="1.89 -2.56 0.65" size="0.285 0.27 0.65" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_dining" type="box" pos="0 2 0.38" size="0.9765 0.601 0.38" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_bench" type="box" pos="-0.52 -2.618 0.26" size="1.15 0.245 0.26" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_lounge" type="box" pos="-2.7 -2.15 0.48" size="0.51 0.52 0.48" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_chair_0" type="box" pos="-1.267 1.67 0.4825" size="0.29 0.22 0.4825" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_chair_1" type="box" pos="-1.267 2.3 0.4825" size="0.29 0.22 0.4825" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_chair_2" type="box" pos="1.267 1.67 0.4825" size="0.29 0.22 0.4825" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom name="apt_chair_3" type="box" pos="1.267 2.3 0.4825" size="0.29 0.22 0.4825" group="3" contype="1" conaffinity="1" rgba="0 0 0 0" friction=".78 .004 .0001" solref=".007 1" />
+    <geom type="mesh" material="home_woodfloor" contype="0" conaffinity="0" group="2" mesh="service_floor" pos="0 0 0" />
+    <geom type="box" pos="-2.58 0.15 0.478" size="0.36 0.62 0.022" material="home_walnut" name="table_B" friction=".83 .006 .0002" solref=".006 1" solimp=".95 .995 .0006" />
+    <geom type="box" pos="-2.875 -0.405 0.228" size="0.028 0.028 0.228" material="svc_graphite" />
+    <geom type="box" pos="-2.875 0.705 0.228" size="0.028 0.028 0.228" material="svc_graphite" />
+    <geom type="box" pos="-2.285 -0.405 0.228" size="0.028 0.028 0.228" material="svc_graphite" />
+    <geom type="box" pos="-2.285 0.705 0.228" size="0.028 0.028 0.228" material="svc_graphite" />
+    <geom type="box" pos="-2.58 0.15 0.13" size="0.29 0.545 0.012" material="home_oak" name="table_rack" />
+    <geom type="box" pos="2.65 0.06 0.839" size="0.258 0.372 0.011" material="svc_ice" name="table_A" friction=".83 .006 .0002" solref=".006 1" solimp=".95 .995 .0006" />
+    <geom type="box" pos="2.918 0.06 0.75" size="0.022 0.409 0.75" material="svc_ice" name="fridge_back" />
+    <geom type="box" pos="2.648 -0.331 0.75" size="0.25 0.018 0.75" material="svc_silver" name="fridge_side_0" />
+    <geom type="box" pos="2.648 0.451 0.75" size="0.25 0.018 0.75" material="svc_silver" name="fridge_side_1" />
+    <geom type="box" pos="2.648 0.06 0.41" size="0.249 0.37 0.407" material="svc_slate" name="freezer" />
+    <geom type="box" pos="2.648 0.06 1.275" size="0.249 0.37 0.225" material="svc_slate" name="upper" />
+    <body name="drink_door" pos="2.367 0 0.811">
+      <joint name="fridge_hinge" type="hinge" axis="0 -1 0" range="0 1.51" limited="true" damping=".32" frictionloss=".085" stiffness=".73" springref="-.085" armature=".004" />
+      <inertial pos="-.004 .06 .112" mass="1.02" diaginertia=".050 .005 .046" />
+      <geom type="box" pos="0 0.06 0.12" size="0.013 0.38 0.111" material="svc_graphite" name="fridge_door" />
+      <geom type="box" pos="-0.041 0.296 0.149" size="0.028 0.009 0.009" material="svc_silver" name="handle_stem" />
+      <geom type="sphere" pos="-0.079 0.296 0.149" size="0.027" material="svc_trim" name="handle" priority="3" friction="1.42 .003 .0001" condim="3" solref=".004 1" solimp=".96 .995 .0005" />
+    </body>
+    <camera name="inside" pos="2.739 0.019 1.013" xyaxes="-0.5002402241 0.8658866659 0 -0.2424124093 -0.1400465473 0.9600120772" fovy="63" />
+    <body name="can" pos="2.456 -0.2 0.90755">
+      <freejoint name="can_free" />
+      <inertial mass="0.35" pos="0 0 0" diaginertia="0.00048101666666666666 0.00048101666666666666 0.000190575" />
+      <geom name="can_collision" type="cylinder" size=".033 .0575" group="3" rgba="0 0 0 0" condim="4" friction=".82 .002 .0003" priority="1" solref=".005 1" solimp=".96 .995 .0005" />
+    </body>
+    <camera name="global" pos="0.2 -7.3 5.85" xyaxes="0.9996511723 0.02641086321 -0 -0.01457263746 0.5515743277 0.8339984408" fovy="45" />
+    <camera name="kitchen" pos="0.94 -1.63 1.42" xyaxes="0.7658015622 -0.6430769529 0 0.1760988272 0.2097054736 0.9617758665" fovy="41" />
+    <camera name="place" pos="-3.07 -1.7 1.05" xyaxes="0.8924571439 -0.4511321827 0 0.1013163384 0.2004301478 0.9744551069" fovy="39" />
+    <camera name="door" pos="1.59 1.075 1.43" xyaxes="-0.7817015961 -0.6236526395 0 0.2511566237 -0.314805905 0.9153237638" fovy="38" />
+    <camera name="room" pos="3.5 -3.9 3.8" xyaxes="0.7025886646 0.7115962116 -0 -0.3383336213 0.3340509173 0.8797387938" fovy="56" />
+  </worldbody>
+  <actuator>
+    <motor name="left_hip_pitch" joint="left_hip_pitch_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_hip_roll" joint="left_hip_roll_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_hip_yaw" joint="left_hip_yaw_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_knee" joint="left_knee_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_ankle_pitch" joint="left_ankle_pitch_joint" gear="1" ctrlrange="-50 50" ctrllimited="true" />
+    <motor name="left_ankle_roll" joint="left_ankle_roll_joint" gear="1" ctrlrange="-50 50" ctrllimited="true" />
+    <motor name="right_hip_pitch" joint="right_hip_pitch_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_hip_roll" joint="right_hip_roll_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_hip_yaw" joint="right_hip_yaw_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_knee" joint="right_knee_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_ankle_pitch" joint="right_ankle_pitch_joint" gear="1" ctrlrange="-50 50" ctrllimited="true" />
+    <motor name="right_ankle_roll" joint="right_ankle_roll_joint" gear="1" ctrlrange="-50 50" ctrllimited="true" />
+    <motor name="waist_roll" joint="waist_roll_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="waist_yaw" joint="waist_yaw_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_shoulder_pitch" joint="left_shoulder_pitch_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_shoulder_roll" joint="left_shoulder_roll_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="left_shoulder_yaw" joint="left_shoulder_yaw_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="left_elbow" joint="left_elbow_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="left_wrist_roll" joint="left_wrist_roll_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="right_shoulder_pitch" joint="right_shoulder_pitch_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_shoulder_roll" joint="right_shoulder_roll_joint" gear="1" ctrlrange="-60 60" ctrllimited="true" />
+    <motor name="right_shoulder_yaw" joint="right_shoulder_yaw_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="right_elbow" joint="right_elbow_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="right_wrist_roll" joint="right_wrist_roll_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="head_pitch" joint="head_pitch_joint" gear="1" ctrlrange="-33 33" ctrllimited="true" />
+    <motor name="head_yaw" joint="head_yaw_joint" gear="1" ctrlrange="-0.86 0.86" ctrllimited="true" />
+    <motor name="left_finger_1" joint="left_finger_1" gear="1" ctrlrange="-30 30" forcerange="-30 30" ctrllimited="true" forcelimited="true" />
+    <motor name="left_finger_2" joint="left_finger_2" gear="1" ctrlrange="-30 30" forcerange="-30 30" ctrllimited="true" forcelimited="true" />
+    <motor name="right_finger_1" joint="right_finger_1" gear="1" ctrlrange="-30 30" forcerange="-30 30" ctrllimited="true" forcelimited="true" />
+    <motor name="right_finger_2" joint="right_finger_2" gear="1" ctrlrange="-30 30" forcerange="-30 30" ctrllimited="true" forcelimited="true" />
+  </actuator>
+  <option timestep=".002" integrator="implicitfast" cone="elliptic" impratio="30" solver="Newton" iterations="50" tolerance="1e-10" />
+  <visual>
+    <global offwidth="1920" offheight="1080" fovy="49" />
+    <quality offsamples="4" shadowsize="2048" numslices="18" numstacks="10" />
+    <map znear=".0014" zfar="35" fogstart="1.2" fogend="6" shadowclip=".77" shadowscale="1.15" />
+    <headlight ambient=".491 .489 .488" diffuse=".27 .26 .244" specular=".14 .14 .14" />
+    <rgba fog=".67 .79 .90 1" />
+  </visual>
+  <statistic center="0 0 1.4" extent="7.8" meansize=".08" />
+</mujoco>

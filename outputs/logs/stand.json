@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "stable_s": 5,
+  "gripper_widths": {
+    "left": [
+      0.08400000028592902,
+      0.003999999470277364,
+      0.03800000022576723
+    ],
+    "right": [
+      0.08400000028568355,
+      0.003999999470197042,
+      0.038000000225765315
+    ]
+  },
+  "arm_errors": [
+    2.3644273191153513e-05,
+    2.1830771449546818e-05
+  ],
+  "root_z_min": 0.6979497953174734,
+  "max_joint_limit_violation": 0.0,
+  "mode": "stand",
+  "sim_s": 19.560000000000038,
+  "steps": 9780,
+  "geom_mu": [
+    1.55,
+    1.55,
+    1.55,
+    1.55,
+    1.0
+  ],
+  "policy": "checkpoints/leg_policy.npz",
+  "trace": "outputs/traces/stand.npz",
+  "trace_sha256": "cf4b53ac40046604ae553af9d6e75fce23d6e2f05a0ac247e03cb0911ebdeea5"
+}

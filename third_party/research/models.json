@@ -1,0 +1,262 @@
+{
+  "upstream": {
+    "unitreerobotics/unitree_ros": "37e8cf528f1e2bded0cd615b63b7b66b6881b3cc",
+    "unitreerobotics/unitree_rl_mjlab": "9a8e1313c762e7f21ca9543950c8323a7d24e230",
+    "unitreerobotics/unitree_mujoco": "1eb6642e3f3fdfb7fb13a9794fd6a2dd93ea0e7d",
+    "robocasa/robocasa": "8471065f52d088a0070d310c0d6ed599d099089e",
+    "kevinzakka/mink": "185051823b456c483e76c5ab295ff9c45773a538"
+  },
+  "upstream_files_checked": 28,
+  "variants": {
+    "unitree_mujoco": {
+      "nq": 36,
+      "nv": 35,
+      "nu": 29,
+      "mass_kg": 28.936924,
+      "actuator_joints": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_roll_joint",
+        "waist_yaw_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "hinge_count": 29,
+      "slider_count": 0
+    },
+    "unitree_rl_mjlab_xml": {
+      "nq": 31,
+      "nv": 30,
+      "nu": 0,
+      "mass_kg": 28.931924,
+      "actuator_joints": [],
+      "hinge_count": 24,
+      "slider_count": 0
+    },
+    "sonic": {
+      "nq": 33,
+      "nv": 32,
+      "nu": 26,
+      "mass_kg": 28.835659,
+      "actuator_joints": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_roll_joint",
+        "waist_yaw_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "head_pitch_joint",
+        "head_yaw_joint"
+      ],
+      "hinge_count": 26,
+      "slider_count": 0
+    },
+    "bare": {
+      "nq": 33,
+      "nv": 32,
+      "nu": 26,
+      "mass_kg": 28.835659,
+      "actuator_joints": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_roll_joint",
+        "waist_yaw_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "head_pitch_joint",
+        "head_yaw_joint"
+      ],
+      "hinge_count": 26,
+      "slider_count": 0
+    },
+    "service": {
+      "nq": 37,
+      "nv": 36,
+      "nu": 30,
+      "mass_kg": 29.5425563,
+      "actuator_joints": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_hip_yaw_joint",
+        "left_knee_joint",
+        "left_ankle_pitch_joint",
+        "left_ankle_roll_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint",
+        "right_hip_yaw_joint",
+        "right_knee_joint",
+        "right_ankle_pitch_joint",
+        "right_ankle_roll_joint",
+        "waist_roll_joint",
+        "waist_yaw_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "head_pitch_joint",
+        "head_yaw_joint",
+        "left_finger_1",
+        "left_finger_2",
+        "right_finger_1",
+        "right_finger_2"
+      ],
+      "hinge_count": 26,
+      "slider_count": 4
+    }
+  },
+  "official_mjcf_placeholder_joints": [
+    "waist_pitch_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "official_velocity": {
+    "actions": 24,
+    "observations": 83,
+    "period_s": 0.02,
+    "indices_in_unitree_mujoco": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "weight_files": []
+  },
+  "project": {
+    "grippers": {
+      "left": {
+        "wrist_tcp_m": [
+          0.181,
+          0.0,
+          0.0
+        ],
+        "pad_gaps_m": [
+          0.0,
+          0.066,
+          0.085
+        ],
+        "mass_kg": 0.549278,
+        "pad_dimensions_m": [
+          0.052,
+          0.012,
+          0.029
+        ],
+        "slider_qpos_indices": [
+          26,
+          27
+        ]
+      },
+      "right": {
+        "wrist_tcp_m": [
+          0.181,
+          0.0,
+          0.0
+        ],
+        "pad_gaps_m": [
+          0.0,
+          0.066,
+          0.085
+        ],
+        "mass_kg": 0.549278,
+        "pad_dimensions_m": [
+          0.052,
+          0.012,
+          0.029
+        ],
+        "slider_qpos_indices": [
+          33,
+          34
+        ]
+      }
+    },
+    "r1_xml_sha256": "2345375529e0cebe3f02a7368fe05d15eafdf33bc2bf79893f0ad77f53e081d1",
+    "initial_contacts_no_floor": 0,
+    "mujoco": "3.17.0"
+  }
+}

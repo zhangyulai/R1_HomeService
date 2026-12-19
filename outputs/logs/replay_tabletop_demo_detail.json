@@ -1,0 +1,61 @@
+{
+  "trace": "outputs/traces/tabletop_demo.npz",
+  "sha256": "d859c169df0b90699810bf55cef28697a5f93e6deac7ddb3bfa2c30be1c47b33",
+  "mujoco": "3.17.0",
+  "detail": true,
+  "fridge": false,
+  "low": false,
+  "geom_mu": {
+    "left_pad_1": 1.55,
+    "left_pad_2": 1.55,
+    "right_pad_1": 1.55,
+    "right_pad_2": 1.55,
+    "floor": 1.0
+  },
+  "steps": 5780,
+  "sim_s": 11.56,
+  "snapshots": 580,
+  "identical_snapshots": 580,
+  "abs_tolerance": 1e-09,
+  "max_abs_error": {
+    "time": 0.0,
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "ctrl": 0.0
+  },
+  "first_bad_snapshot": null,
+  "warnings": 0,
+  "command_limit_excess": 0.0,
+  "verified": true,
+  "unexpected_contacts": 0,
+  "first_unexpected": null,
+  "support": {
+    "left_steps": 5779,
+    "right_steps": 5779,
+    "no_foot_steps": 1,
+    "min_pelvis_m": 0.6979467294154378,
+    "min_up_axis_z": 0.9999999935182998,
+    "both_feet_final_step": true
+  },
+  "can": {
+    "bilateral_steps": 3441,
+    "peak_pad_N": [
+      16.043842855712864,
+      16.026414037334654
+    ],
+    "longest_unsupported_bilateral_grip_s": 6.166,
+    "feet_midpoint_net_m_during_grip": 7.853588611362883e-08,
+    "max_lift_m": 0.11213988464072511,
+    "longest_grip_above_10cm_s": 5.376,
+    "table_A_steps": 2690,
+    "table_B_steps": 0,
+    "terminal_B_support_without_pad_s": 0.0,
+    "final_3s_B_max_offset_m": null,
+    "final_xyz_m": [
+      2.4201093521012824,
+      -0.2000141089447963,
+      0.9095654985507325
+    ],
+    "final_tilt_deg": 2.0475725065925894
+  }
+}
